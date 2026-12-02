@@ -39,9 +39,11 @@
   var ORDEN = [8, 2, 0, 1, 3, 4, 5, 6, 7];
   var ARTICULOS = [
     /* El pulso del seguro (antes Actualidad Insurtech) */
-    { f: '2026-11-27_actualidad-insurtech.html', t: 'La IA ya genera siniestros y pólizas propias. ¿Quién paga cuando falla?', c: [8, 0], m: 2, n: 1 },
+    { f: '2026-11-27_actualidad-insurtech.html', t: 'La IA ya genera siniestros y pólizas propias. ¿Quién paga cuando falla?', c: [8, 0], m: 2 },
     { f: '2026-11-20_actualidad-mundo-seguro.html', t: 'Los reguladores fijan las reglas de la IA en el seguro mientras el mercado sigue vendiendo', c: [8, 0], m: 2 },
     { f: '2026-11-14_actualidad-insurtech.html', t: 'La IA ya prepara, cotiza y asegura. ¿Quién firma?', c: [8, 4], m: 2 },
+    /* Crónica de la II Conferência de Microsseguros e Seguros Inclusivos (Río, 26-11-2026) */
+    { f: '2026-12-02_garcia-cronica-conferencia-microseguros-rio.html', t: 'Seguros inclusivos en Río de Janeiro: romper el ciclo de la pobreza', c: [5, 6], m: 4, n: 1 },
     /* Corredores y Distribución */
     { f: '2026-11-19_ia-libera-horas-corredor-reinversion.html', t: 'La IA libera horas del corredor: ¿quién decide en qué se reinvierten?', c: [2, 0], m: 5 },
     { f: '2026-11-12_corredores-agentes-ia-relacion-humana.html', t: '3.442 corredores y un nuevo colega que no duerme: ¿qué queda para la relación humana?', c: [2, 0], m: 6 },
@@ -72,7 +74,7 @@
     { f: 'aseguramiento-ia-agentica.html', t: 'El mapa legal y el aseguramiento de la responsabilidad ante los errores de la IA', c: 0, m: 12 },
     { f: 'Sabadell_Seguros_cx.html', t: 'El modelo de experiencia de cliente de Sabadell Seguros: IA con intervención humana', c: 0, m: 7 },
     /* Ciberriesgos */
-    { f: 'apagon-tecnologico-y-seguro.html', t: 'Apagón tecnológico y seguro: el error se multiplica, pero la póliza no responde', c: [1, 6], m: 19, n: 1 },
+    { f: 'apagon-tecnologico-y-seguro.html', t: 'Apagón tecnológico y seguro: el error se multiplica, pero la póliza no responde', c: [1, 6], m: 19 },
     { f: 'ciberriesgos-y-seguros.html', t: 'La IA ya ataca. Las pólizas, todavía no se han enterado', c: 1, m: 9 },
     { f: 'ciberseguro-informe-coi.html', t: 'Ciberseguro: estado del mercado y brechas de cobertura', c: 1, m: 7 },
     /* Factor Humano y Seguro */
@@ -93,8 +95,8 @@
     { f: 'informe-vullierme-waniwani.html', t: 'Informe Vullierme-Waniwani: microaseguramiento e inclusión financiera', c: 5, m: 6 },
     { f: 'seguro-vida-prima-de-relevancia.html', t: 'Capgemini y LIMRA 2027: el seguro de vida tiene un problema de traducción', c: 5, m: 11 },
     /* Risks Management · Líderes en acción */
-    { f: '2026-11-27_aliguer-seis-anos-despues-ia-familiar.html', t: 'Seis años después, la IA me resulta extrañamente familiar', c: [6, 0], m: 9, n: 1 },
-    { f: '2026-11-27_salsi-cuanto-vale-un-corredor-de-seguros.html', t: '¿Cuánto vale un corredor de seguros… y para quién?', c: [6, 2], m: 5, n: 1 },
+    { f: '2026-11-27_aliguer-seis-anos-despues-ia-familiar.html', t: 'Seis años después, la IA me resulta extrañamente familiar', c: [6, 0], m: 9 },
+    { f: '2026-11-27_salsi-cuanto-vale-un-corredor-de-seguros.html', t: '¿Cuánto vale un corredor de seguros… y para quién?', c: [6, 2], m: 5 },
     { f: '2026-11-10_salsi-ciberataque-derretir-negocio.html', t: '¿Quién dijo que un ciberataque no puede derretir un negocio?', c: [7, 6], m: 6 },
     { f: '2026-10-28_salsi-gestionar-riesgos-no-es-suficiente.html', t: 'Gestionar riesgos no es suficiente', c: [7, 6], m: 5 }
   ];
