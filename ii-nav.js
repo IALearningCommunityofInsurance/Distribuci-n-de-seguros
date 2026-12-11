@@ -38,10 +38,12 @@
   /* Orden de los bloques en el panel (índices de AREAS) */
   var ORDEN = [8, 2, 0, 1, 3, 4, 5, 6, 7];
   var ARTICULOS = [
+    /* El pulso del seguro · entrega 5 */
+    { f: '2026-12-11_actualidad-insurtech.html', t: 'Antes de que falle: ¿quién estaría comprobando el riesgo?', c: [8, 0], m: 2, n: 1 },
     /* IA · Distribución: Agentic Insurance Protocol */
     { f: '2026-12-09_agentic-insurance-protocol-reglas.html', t: 'Waniwani lanza Agentic Insurance Protocol (AIP) para ordenar la acción de un Agente IA en Estados Unidos, Reino Unido y Francia', c: [2, 0], m: 7, n: 1 },
     /* El pulso del seguro (antes Actualidad Insurtech) */
-    { f: '2026-12-04_actualidad-insurtech.html', t: 'El agente de IA ya llega al cliente. ¿Quién respondería por él?', c: [8, 0], m: 2, n: 1 },
+    { f: '2026-12-04_actualidad-insurtech.html', t: 'El agente de IA ya llega al cliente. ¿Quién respondería por él?', c: [8, 0], m: 2 },
     { f: '2026-11-27_actualidad-insurtech.html', t: 'La IA ya genera siniestros y pólizas propias. ¿Quién paga cuando falla?', c: [8, 0], m: 2 },
     { f: '2026-11-20_actualidad-mundo-seguro.html', t: 'Los reguladores fijan las reglas de la IA en el seguro mientras el mercado sigue vendiendo', c: [8, 0], m: 2 },
     { f: '2026-11-14_actualidad-insurtech.html', t: 'La IA ya prepara, cotiza y asegura. ¿Quién firma?', c: [8, 4], m: 2 },
