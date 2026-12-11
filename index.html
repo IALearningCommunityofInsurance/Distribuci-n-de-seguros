@@ -232,8 +232,8 @@
       </a>
     </div>
     <div class="hero-stats">
-      <div class="stat"><div class="stat-num">54</div><div class="stat-label">Artículos publicados</div></div>
-      <div class="stat"><div class="stat-num">11</div><div class="stat-label">Áreas temáticas</div></div>
+      <div class="stat"><div class="stat-num" id="ii-total">55</div><div class="stat-label">Artículos publicados</div></div>
+      <div class="stat"><div class="stat-num" id="ii-areas">10</div><div class="stat-label">Áreas temáticas</div></div>
       <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Años de expertise</div></div>
     </div>
   </div>
@@ -371,7 +371,7 @@
     <div class="biblioteca-header">
       <div>
         <div class="section-label">Biblioteca de análisis</div>
-        <h2>Todos los artículos <span class="biblioteca-count">— 54 publicaciones</span></h2>
+        <h2>Todos los artículos <span class="biblioteca-count">— 55 publicaciones</span></h2>
       </div>
     </div>
 
@@ -1225,5 +1225,17 @@ document.querySelectorAll('[data-ponencia]').forEach(function (a) {
   </script>
 </div>
 
+<script>
+/* Contadores de la portada: se calculan a partir de las tarjetas (cada artículo cuenta una vez) */
+(function(){
+  var vistos={}, secciones=document.querySelectorAll(".cat-section");
+  document.querySelectorAll(".cat-section a.articulo-card").forEach(function(a){ vistos[a.getAttribute("href").split("#")[0].split("/").pop()]=1; });
+  var n=Object.keys(vistos).length; if(!n) return;
+  document.getElementById("ii-total").textContent=n;
+  document.getElementById("ii-areas").textContent=secciones.length;
+  document.querySelector(".biblioteca-count").textContent="— "+n+" publicaciones";
+  secciones.forEach(function(s){ var b=s.querySelector(".cat-count-badge"); if(b) b.textContent=s.querySelectorAll("a.articulo-card").length; });
+})();
+</script>
 </body>
 </html>
