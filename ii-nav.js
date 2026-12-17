@@ -38,6 +38,8 @@
   /* Orden de los bloques en el panel (índices de AREAS) */
   var ORDEN = [8, 2, 0, 1, 3, 4, 5, 6, 7];
   var ARTICULOS = [
+    /* Líderes en acción: Marco Salsi */
+    { f: '2026-12-18_salsi-estamos-preparados-para-que-nos-evaluen.html', t: 'Aseguradoras y corredores de seguros: ¿estamos preparados para que nos evalúen?', c: [6, 2], m: 6, n: 1 },
     /* El pulso del seguro · entrega 5 */
     { f: '2026-12-11_actualidad-insurtech.html', t: 'Antes de que falle: ¿quién estaría comprobando el riesgo?', c: [8, 0], m: 2, n: 1 },
     /* IA · Distribución: Agentic Insurance Protocol */
