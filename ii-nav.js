@@ -40,8 +40,10 @@
   var ARTICULOS = [
     /* Líderes en acción: Marco Salsi */
     { f: '2026-12-18_salsi-estamos-preparados-para-que-nos-evaluen.html', t: 'Aseguradoras y corredores de seguros: ¿estamos preparados para que nos evalúen?', c: [6, 2], m: 6, n: 1 },
+    /* El pulso del seguro · entrega 6 */
+    { f: '2026-12-18_actualidad-insurtech.html', t: 'Si el cliente pregunta a la IA, ¿quién responde por la respuesta?', c: [8, 0], m: 2, n: 1 },
     /* El pulso del seguro · entrega 5 */
-    { f: '2026-12-11_actualidad-insurtech.html', t: 'Antes de que falle: ¿quién estaría comprobando el riesgo?', c: [8, 0], m: 2, n: 1 },
+    { f: '2026-12-11_actualidad-insurtech.html', t: 'Antes de que falle: ¿quién estaría comprobando el riesgo?', c: [8, 0], m: 2 },
     /* IA · Distribución: Agentic Insurance Protocol */
     { f: '2026-12-09_agentic-insurance-protocol-reglas.html', t: 'Waniwani lanza Agentic Insurance Protocol (AIP) para ordenar la acción de un Agente IA en Estados Unidos, Reino Unido y Francia', c: [2, 0], m: 7, n: 1 },
     /* El pulso del seguro (antes Actualidad Insurtech) */
