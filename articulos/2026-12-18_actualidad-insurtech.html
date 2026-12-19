@@ -23,11 +23,12 @@
 <script src="/medicion.js"></script>
 <style>
 body{margin:0;background:#F6F6F4}
-.ii-top{background:#183577;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;font-family:Arial,Helvetica,sans-serif}
+.ii-top{background:#002855;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;font-family:Arial,Helvetica,sans-serif}
 .ii-top a{color:#fff;text-decoration:none;font-weight:700}
 .ii-top a.ii-back{font-weight:400;font-size:14px;opacity:.9}
 .ii-main{padding:40px 20px 56px}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Krub:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 <header class="ii-top"><a href="/">Insur·Insights</a><a class="ii-back" href="/#articulos">← Volver a la biblioteca</a></header>
@@ -36,11 +37,14 @@ body{margin:0;background:#F6F6F4}
 <style>
 #ii-art{font-family:Arial,Helvetica,sans-serif;color:#595959;max-width:760px;margin:0 auto;line-height:1.6;font-size:17px}
 #ii-art *{box-sizing:border-box}
-#ii-art .ii-head{position:relative;overflow:hidden;background:linear-gradient(135deg,#183577 0%,#10265a 100%);border-radius:8px;padding:30px 28px 0;margin:0 0 28px}
+#ii-art .ii-head{position:relative;overflow:hidden;background:#002855;border-radius:8px;padding:30px 28px 22px;margin:0 0 28px;font-family:Krub,Arial,Helvetica,sans-serif}
+#ii-art .ii-head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,#e5352a 0 34%,#ff977e 34% 67%,#167f9c 67% 100%)}
+#ii-art .ii-logo{position:absolute;top:22px;right:26px;width:132px;height:auto;z-index:2}
+#ii-art .ii-eyebrow{position:relative;font-family:Krub,Arial,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#ff977e;font-weight:700;margin:0 0 6px}
 #ii-art .ii-globe{position:absolute;inset:0;width:100%;height:100%}
-#ii-art .ii-brand{position:relative;font-family:Georgia,serif;font-size:36px;line-height:1.15;color:#fff;margin:0 0 8px;font-weight:700}
-#ii-art .ii-week{position:relative;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#F1957C;font-weight:700;margin:0}
-#ii-art .ii-nro{color:#C89646;white-space:nowrap}
+#ii-art .ii-brand{position:relative;font-family:Krub,Arial,sans-serif;font-size:44px;line-height:1.1;color:#fff;margin:0 0 10px;font-weight:700}
+#ii-art .ii-week{position:relative;font-family:Krub,Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ff977e;font-weight:700;margin:0}
+#ii-art .ii-nro{color:#ff977e;white-space:nowrap}
 #ii-art .ii-pulse{position:relative;display:block;width:100%;height:auto;margin-top:6px}
 #ii-art h1{font-family:Georgia,serif;font-size:34px;line-height:1.2;color:#595959;margin:0 0 16px}
 #ii-art .ii-lead{font-size:19px;border-left:4px solid #E4382E;padding:4px 0 4px 16px;margin:0 0 32px}
@@ -55,7 +59,7 @@ body{margin:0;background:#F6F6F4}
 #ii-art .ii-close{background:#595959;color:#fff;padding:24px 26px;border-radius:6px;margin-top:12px}
 #ii-art .ii-close strong{color:#F1957C}
 #ii-art .ii-close p{margin:0}
-@media(max-width:560px){#ii-art .ii-brand{font-size:27px}#ii-art .ii-head{padding:22px 18px 0}#ii-art .ii-mk{r:21px}#ii-art .ii-mn{font-size:27px}#ii-art h1{font-size:27px}#ii-art .ii-item{gap:12px}#ii-art .ii-num{flex-basis:36px;height:36px;font-size:17px}}
+@media(max-width:560px){#ii-art .ii-logo{position:relative;top:auto;right:auto;display:block;margin:0 0 12px auto;width:96px}#ii-art .ii-brand{font-size:32px}#ii-art .ii-head{padding:22px 18px 0}#ii-art .ii-mk{r:21px}#ii-art .ii-mn{font-size:27px}#ii-art h1{font-size:27px}#ii-art .ii-item{gap:12px}#ii-art .ii-num{flex-basis:36px;height:36px;font-size:17px}}
 </style>
 <a id="actualidad-insurtech"></a>
 <div class="ii-head">
@@ -64,11 +68,13 @@ body{margin:0;background:#F6F6F4}
 <circle cx="630" cy="70" r="170"/><ellipse cx="630" cy="70" rx="110" ry="170"/><ellipse cx="630" cy="70" rx="48" ry="170"/>
 <line x1="460" y1="70" x2="800" y2="70"/><path d="M482,10 Q630,40 778,10"/><path d="M482,130 Q630,100 778,130"/>
 </g></svg>
+<img class="ii-logo" src="/img/coi-logo-blanco.png" alt="Community of Insurance" width="132" height="57">
+<p class="ii-eyebrow">Insur·Insights · El seguro que viene</p>
 <p class="ii-brand">El pulso del seguro</p>
 <p class="ii-week">Semana del 12 al 18 de diciembre <span class="ii-nro">· Entrega nº 6</span></p>
 <svg class="ii-pulse" viewBox="0 0 760 130" role="img" aria-label="Línea de pulso con seis latidos numerados, uno por noticia">
-<path d="M0,96 L30,96 L40,90 L48,96 L58,106 L70,40 L81,120 L94,96 L108,88 L120,96 L154,96 L164,90 L172,96 L182,106 L194,28 L205,120 L218,96 L232,88 L244,96 L278,96 L288,90 L296,96 L306,106 L318,46 L329,120 L342,96 L356,88 L368,96 L402,96 L412,90 L420,96 L430,106 L442,24 L453,120 L466,96 L480,88 L492,96 L526,96 L536,90 L544,96 L554,106 L566,36 L577,120 L590,96 L604,88 L616,96 L650,96 L660,90 L668,96 L678,106 L690,32 L701,120 L714,96 L728,88 L740,96 L760,96" fill="none" stroke="#E4382E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<circle class="ii-mk" cx="70" cy="40" r="12" fill="#C89646"/><text class="ii-mn" x="70" y="40" dy=".35em" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#183577">1</text><circle class="ii-mk" cx="194" cy="28" r="12" fill="#C89646"/><text class="ii-mn" x="194" y="28" dy=".35em" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#183577">2</text><circle class="ii-mk" cx="318" cy="46" r="12" fill="#C89646"/><text class="ii-mn" x="318" y="46" dy=".35em" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#183577">3</text><circle class="ii-mk" cx="442" cy="24" r="12" fill="#C89646"/><text class="ii-mn" x="442" y="24" dy=".35em" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#183577">4</text><circle class="ii-mk" cx="566" cy="36" r="12" fill="#C89646"/><text class="ii-mn" x="566" y="36" dy=".35em" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#183577">5</text><circle class="ii-mk" cx="690" cy="32" r="12" fill="#C89646"/><text class="ii-mn" x="690" y="32" dy=".35em" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#183577">6</text>
+<path d="M0,96 L30,96 L40,90 L48,96 L58,106 L70,40 L81,120 L94,96 L108,88 L120,96 L154,96 L164,90 L172,96 L182,106 L194,28 L205,120 L218,96 L232,88 L244,96 L278,96 L288,90 L296,96 L306,106 L318,46 L329,120 L342,96 L356,88 L368,96 L402,96 L412,90 L420,96 L430,106 L442,24 L453,120 L466,96 L480,88 L492,96 L526,96 L536,90 L544,96 L554,106 L566,36 L577,120 L590,96 L604,88 L616,96 L650,96 L660,90 L668,96 L678,106 L690,32 L701,120 L714,96 L728,88 L740,96 L760,96" fill="none" stroke="#e5352a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="ii-mk" cx="70" cy="40" r="12" fill="#ff977e"/><text class="ii-mn" x="70" y="40" dy=".35em" text-anchor="middle" font-family="Krub,Arial,sans-serif" font-size="14" font-weight="700" fill="#002855">1</text><circle class="ii-mk" cx="194" cy="28" r="12" fill="#ff977e"/><text class="ii-mn" x="194" y="28" dy=".35em" text-anchor="middle" font-family="Krub,Arial,sans-serif" font-size="14" font-weight="700" fill="#002855">2</text><circle class="ii-mk" cx="318" cy="46" r="12" fill="#ff977e"/><text class="ii-mn" x="318" y="46" dy=".35em" text-anchor="middle" font-family="Krub,Arial,sans-serif" font-size="14" font-weight="700" fill="#002855">3</text><circle class="ii-mk" cx="442" cy="24" r="12" fill="#ff977e"/><text class="ii-mn" x="442" y="24" dy=".35em" text-anchor="middle" font-family="Krub,Arial,sans-serif" font-size="14" font-weight="700" fill="#002855">4</text><circle class="ii-mk" cx="566" cy="36" r="12" fill="#ff977e"/><text class="ii-mn" x="566" y="36" dy=".35em" text-anchor="middle" font-family="Krub,Arial,sans-serif" font-size="14" font-weight="700" fill="#002855">5</text><circle class="ii-mk" cx="690" cy="32" r="12" fill="#ff977e"/><text class="ii-mn" x="690" y="32" dy=".35em" text-anchor="middle" font-family="Krub,Arial,sans-serif" font-size="14" font-weight="700" fill="#002855">6</text>
 </svg>
 </div>
 <h1>Si el cliente pregunta a la IA, ¿quién responde por la respuesta?</h1>
