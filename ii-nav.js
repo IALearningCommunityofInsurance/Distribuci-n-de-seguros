@@ -118,6 +118,21 @@
   var INDEX = ROOT + '#articulos';
   var HOME = ROOT;
 
+  /* Retorno a la app: si el lector llega desde la app de la comunidad (enlace con ?volver=<url>), se muestra
+     «← App» en el dock. Solo se aceptan direcciones https de la lista blanca; se recuerda durante la sesión. */
+  var VOLVER = (function () {
+    var OK = ['claude.ai', 'app.communityofinsurance.com'], v = null;
+    function valida(u) {
+      try { var x = new URL(u); return x.protocol === 'https:' && OK.indexOf(x.hostname) !== -1 ? x.href : null; }
+      catch (e) { return null; }
+    }
+    try { v = valida(new URLSearchParams(location.search).get('volver')); } catch (e) {}
+    try {
+      if (v) sessionStorage.setItem('ii-volver', v); else v = valida(sessionStorage.getItem('ii-volver'));
+    } catch (e) {}
+    return v;
+  })();
+
   function href(a) { return ROOT + 'articulos/' + a.f; }
   function cats(a) { return Array.isArray(a.c) ? a.c : [a.c]; }   /* áreas del artículo (la primera es la principal) */
   function norm(s) {
@@ -153,6 +168,8 @@
     'display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:var(--n);',
     'box-shadow:0 10px 30px rgba(0,0,0,.30),0 2px 6px rgba(0,0,0,.20);border:1px solid rgba(255,255,255,.12);',
     'max-width:calc(100vw - 20px);transition:transform .25s ease,opacity .25s ease}',
+    '.iinav-app{background:rgba(255,255,255,.14)}',
+    '@media(max-width:420px){.iinav-dock:has(.iinav-app) .iinav-btn{padding:0 11px;gap:6px}}',
     '.iinav-dock.iinav-hide{transform:translate(-50%,120%);opacity:0}',
     '.iinav-btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border:0;border-radius:999px;background:transparent;',
     'color:#fff;font-weight:600;font-size:14px;letter-spacing:.01em;white-space:nowrap;transition:background .15s,color .15s}',
@@ -263,6 +280,7 @@
     root.innerHTML =
       '<div class="iinav-progress" aria-hidden="true"><i></i></div>' +
       '<nav class="iinav-dock" aria-label="Navegación de la biblioteca">' +
+        (VOLVER ? '<a class="iinav-btn iinav-app" id="iinav-app" href="' + VOLVER + '" title="Volver a la app de la comunidad">' + IC.back + '<span>App</span></a>' : '') +
         '<a class="iinav-btn" id="iinav-home" href="' + INDEX + '" title="Volver al índice de artículos">' + IC.back + '<span>Biblioteca</span></a>' +
         '<button type="button" class="iinav-btn iinav-primary" id="iinav-open" aria-haspopup="dialog" aria-expanded="false" title="Buscar y elegir otro artículo (atajo: /)">' + IC.list + '<span>Artículos</span></button>' +
         '<button type="button" class="iinav-btn iinav-icon" id="iinav-up" aria-label="Subir al inicio del artículo" title="Subir al inicio">' + IC.up + '</button>' +
@@ -428,7 +446,8 @@
           '<h2>' + esc(head !== -1 && compartidos >= 3 ? 'Más análisis de ' + AREAS[head] : 'Más análisis del hub') + '</h2>' +
           '<div class="iinav-cards">' + cards + '</div>' +
           '<div class="iinav-actions">' +
-            '<a class="iinav-cta pri" href="' + INDEX + '">' + IC.back + 'Volver a la biblioteca</a>' +
+            (VOLVER ? '<a class="iinav-cta pri" href="' + VOLVER + '">' + IC.back + 'Volver a la app</a>' : '') +
+            '<a class="iinav-cta ' + (VOLVER ? 'sec' : 'pri') + '" href="' + INDEX + '">' + IC.back + 'Volver a la biblioteca</a>' +
             '<button type="button" class="iinav-cta sec" id="iinav-open2">' + IC.list + 'Ver los ' + ARTICULOS.length + ' artículos</button>' +
           '</div></div>';
         var footers = document.querySelectorAll('footer');
