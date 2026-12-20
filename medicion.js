@@ -49,6 +49,7 @@
       '#ii-cookies .ii-b{display:flex;gap:10px;flex-wrap:wrap}' +
       '#ii-cookies button{flex:1 1 140px;cursor:pointer;border:2px solid #fff;border-radius:5px;background:#fff;color:#002855;font:600 15px Krub,Arial,sans-serif;padding:9px 16px}' +
       '#ii-cookies-open{position:fixed;left:10px;bottom:10px;z-index:2147482999;cursor:pointer;background:#002855;color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:20px;font:500 12px Krub,Arial,sans-serif;padding:5px 12px}' +
+      '@media (max-width:820px){body:has(.iinav-dock) #ii-cookies-open{bottom:calc(84px + env(safe-area-inset-bottom))}}' +
       '@media print{#ii-cookies,#ii-cookies-open{display:none!important}}';
     document.head.appendChild(css);
 
