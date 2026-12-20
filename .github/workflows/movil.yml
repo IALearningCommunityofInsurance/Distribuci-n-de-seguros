@@ -1,0 +1,23 @@
+name: Adaptación a móvil de los artículos
+on:
+  push:
+    branches: [main]
+    paths: ['articulos/**']
+permissions:
+  contents: write
+jobs:
+  movil:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Añadir movil.css y viewport donde falten
+        run: python3 .github/scripts/asegurar_movil.py
+      - name: Guardar cambios si los hay
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "Insur·Insights bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add articulos
+            git commit -m "Adaptación a móvil: enlaza movil.css en artículos nuevos"
+            git push
+          fi
