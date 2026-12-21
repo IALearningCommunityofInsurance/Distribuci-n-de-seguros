@@ -53,6 +53,8 @@
     { f: '2026-11-14_actualidad-insurtech.html', t: 'La IA ya prepara, cotiza y asegura. ¿Quién firma?', c: [8, 4], m: 2 },
     /* Crónica de la II Conferência de Microsseguros e Seguros Inclusivos (Río, 26-11-2026) */
     { f: '2026-12-02_garcia-cronica-conferencia-microseguros-rio.html', t: 'Seguros inclusivos en Río de Janeiro: romper el ciclo de la pobreza', c: [5, 6], m: 4, n: 1 },
+    /* Mercados · Corredores: ciclo blando, Swiss Re sigma 5/2026 */
+    { f: '2026-12-01_no-vida-ciclo-blando-swiss-re.html', t: 'No vida: cuando el precio deja de empujar, empieza la prueba del oficio', c: [5, 2], m: 5, n: 1 },
     /* Corredores y Distribución */
     { f: '2026-11-19_ia-libera-horas-corredor-reinversion.html', t: 'La IA libera horas del corredor: ¿quién decide en qué se reinvierten?', c: [2, 0], m: 5 },
     { f: '2026-11-12_corredores-agentes-ia-relacion-humana.html', t: '3.442 corredores y un nuevo colega que no duerme: ¿qué queda para la relación humana?', c: [2, 0], m: 6 },
