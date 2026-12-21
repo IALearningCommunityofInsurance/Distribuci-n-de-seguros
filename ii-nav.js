@@ -38,6 +38,8 @@
   /* Orden de los bloques en el panel (índices de AREAS) */
   var ORDEN = [8, 2, 0, 1, 3, 4, 5, 6, 7];
   var ARTICULOS = [
+    /* Conferencia APECOSE 2026 · Carlos Biurrun */
+    { f: 'crisis-corredurias-seguros-evolucionar-o-perder-relevancia.html', t: '¿Crisis en las Corredurías de Seguros? Evolucionar o perder relevancia', c: 2, m: 45, n: 1 },
     /* Líderes en acción: Marcelo Rodríguez Valentini */
     { f: '2026-12-21_el-que-a-precio-mata-a-precio-muere.html', t: 'El que a precio mata, a precio muere', c: [2, 6], m: 14, n: 1 },
     /* Líderes en acción: José Luis Calderón */
