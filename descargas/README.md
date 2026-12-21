@@ -2,6 +2,7 @@
 
 ## 📄 Documentos
 
+- [El futuro del seguro de vida y salud según Aviva – José Luis Calderón](El-futuro-del-seguro-de-vida-y-salud-segun-Aviva_JoseLuisCalderon.pdf)
 - [El seguro en el horizonte 2030 – Carlos Biurrun](El-seguro-en-el-horizonte-2030_CarlosBiurrun.pdf)
 - [VoiceIQ: cuando el cliente llama – Enric Aliguer](VoiceIQ-cuando-el-cliente-llama_EnricAliguerpdf.pdf)
 

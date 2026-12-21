@@ -38,6 +38,8 @@
   /* Orden de los bloques en el panel (índices de AREAS) */
   var ORDEN = [8, 2, 0, 1, 3, 4, 5, 6, 7];
   var ARTICULOS = [
+    /* Líderes en acción: José Luis Calderón */
+    { f: '2026-12-21_calderon-aviva-vital-digicare-seguro-vida-que-se-vive.html', t: 'El seguro de vida que se vive: ¿y si Aviva Vital llegó diez años antes de tiempo?', c: [6, 5], m: 6, n: 1 },
     /* Líderes en acción: Marco Salsi */
     { f: '2026-12-18_salsi-estamos-preparados-para-que-nos-evaluen.html', t: 'Aseguradoras y corredores de seguros: ¿estamos preparados para que nos evalúen?', c: [6, 2], m: 6, n: 1 },
     /* El pulso del seguro · entrega 6 */
