@@ -50,3 +50,9 @@
   .tl-item{gap:12px}
   .footer{padding:28px var(--gutter)}
 }
+
+/* El pulso del seguro: el logo de COI nunca se monta sobre el título.
+   Hasta 700 px de ancho, el logo va encima del título. */
+@media (max-width:700px){
+  #ii-art .ii-head img.ii-logo{position:relative !important;top:auto !important;right:auto !important;display:block !important;margin:0 0 14px 0 !important;width:112px !important;height:auto !important}
+}
