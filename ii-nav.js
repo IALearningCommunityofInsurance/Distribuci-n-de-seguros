@@ -46,8 +46,10 @@
     { f: '2026-12-21_calderon-aviva-vital-digicare-seguro-vida-que-se-vive.html', t: 'El seguro de vida que se vive: ¿y si Aviva Vital llegó diez años antes de tiempo?', c: [6, 5], m: 6, n: 1 },
     /* Líderes en acción: Marco Salsi */
     { f: '2026-12-18_salsi-estamos-preparados-para-que-nos-evaluen.html', t: 'Aseguradoras y corredores de seguros: ¿estamos preparados para que nos evalúen?', c: [6, 2], m: 6, n: 1 },
+    /* El pulso del seguro · entrega 7 */
+    { f: '2026-12-25_actualidad-insurtech.html', t: 'La IA ahorra, dicen; pero solo el 38 % la liga a resultados', c: [8, 0], m: 2, n: 1 },
     /* El pulso del seguro · entrega 6 */
-    { f: '2026-12-18_actualidad-insurtech.html', t: 'Si el cliente pregunta a la IA, ¿quién responde por la respuesta?', c: [8, 0], m: 2, n: 1 },
+    { f: '2026-12-18_actualidad-insurtech.html', t: 'Si el cliente pregunta a la IA, ¿quién responde por la respuesta?', c: [8, 0], m: 2 },
     /* El pulso del seguro · entrega 5 */
     { f: '2026-12-11_actualidad-insurtech.html', t: 'Antes de que falle: ¿quién estaría comprobando el riesgo?', c: [8, 0], m: 2 },
     /* IA · Distribución: Agentic Insurance Protocol */
