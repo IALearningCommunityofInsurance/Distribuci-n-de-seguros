@@ -43,11 +43,11 @@
     /* Conferencia APECOSE 2026 · Carlos Biurrun */
     { f: 'crisis-corredurias-seguros-evolucionar-o-perder-relevancia.html', t: '¿Crisis en las Corredurías de Seguros? Evolucionar o perder relevancia', c: 2, m: 45, n: 1 },
     /* Líderes en acción: Marcelo Rodríguez Valentini */
-    { f: '2026-12-21_el-que-a-precio-mata-a-precio-muere.html', t: 'El que a precio mata, a precio muere', c: [2, 6], m: 14, n: 1 },
+    { f: '2026-12-21_el-que-a-precio-mata-a-precio-muere.html', t: 'El que a precio mata, a precio muere', c: [2, 6], m: 14 },
     /* Líderes en acción: José Luis Calderón */
-    { f: '2026-12-21_calderon-aviva-vital-digicare-seguro-vida-que-se-vive.html', t: 'El seguro de vida que se vive: ¿y si Aviva Vital llegó diez años antes de tiempo?', c: [6, 5], m: 6, n: 1 },
+    { f: '2026-12-21_calderon-aviva-vital-digicare-seguro-vida-que-se-vive.html', t: 'El seguro de vida que se vive: ¿y si Aviva Vital llegó diez años antes de tiempo?', c: [6, 5], m: 6 },
     /* Líderes en acción: Marco Salsi */
-    { f: '2026-12-18_salsi-estamos-preparados-para-que-nos-evaluen.html', t: 'Aseguradoras y corredores de seguros: ¿estamos preparados para que nos evalúen?', c: [6, 2], m: 6, n: 1 },
+    { f: '2026-12-18_salsi-estamos-preparados-para-que-nos-evaluen.html', t: 'Aseguradoras y corredores de seguros: ¿estamos preparados para que nos evalúen?', c: [6, 2], m: 6 },
     /* El pulso del seguro · entrega 7 */
     { f: '2026-12-25_actualidad-insurtech.html', t: 'La IA ahorra, dicen; pero solo el 38 % la liga a resultados', c: [8, 0], m: 2, n: 1 },
     /* El pulso del seguro · entrega 6 */
@@ -62,7 +62,7 @@
     { f: '2026-11-20_actualidad-mundo-seguro.html', t: 'Los reguladores fijan las reglas de la IA en el seguro mientras el mercado sigue vendiendo', c: [8, 0], m: 2 },
     { f: '2026-11-14_actualidad-insurtech.html', t: 'La IA ya prepara, cotiza y asegura. ¿Quién firma?', c: [8, 4], m: 2 },
     /* Crónica de la II Conferência de Microsseguros e Seguros Inclusivos (Río, 26-11-2026) */
-    { f: '2026-12-02_garcia-cronica-conferencia-microseguros-rio.html', t: 'Seguros inclusivos en Río de Janeiro: romper el ciclo de la pobreza', c: [5, 6], m: 4, n: 1 },
+    { f: '2026-12-02_garcia-cronica-conferencia-microseguros-rio.html', t: 'Seguros inclusivos en Río de Janeiro: romper el ciclo de la pobreza', c: [5, 6], m: 4 },
     /* Mercados · Corredores: ciclo blando, Swiss Re sigma 5/2026 */
     { f: '2026-12-01_no-vida-ciclo-blando-swiss-re.html', t: 'No vida: cuando el precio deja de empujar, empieza la prueba del oficio', c: [5, 2], m: 5, n: 1 },
     /* Corredores y Distribución */
