@@ -1,0 +1,426 @@
+[
+ {
+  "n": 8,
+  "semana": "Semana del 26 al 30 de diciembre",
+  "fecha": "2026-12-30",
+  "url": "/articulos/2026-12-30_actualidad-insurtech.html",
+  "titulo": "El cliente entra por otra puerta: ¿quién lo acompañará hasta el final?",
+  "lead": "El banco, el coche, el chat y las redes de corredurías se disputan el primer contacto. ¿Quién estaría al lado del cliente cuando toque decidir o reclamar?",
+  "cierre": "Si el cliente llega por una puerta que no es la tuya, ¿qué le haría quedarse contigo? No es una predicción. Es una invitación a revisar el enfoque.",
+  "noticias": [
+   {
+    "t": "Santander busca bróker para sus seguros de empresas",
+    "p": "El socio tendría el 51 % de una nueva correduría; el banco, el 49 %. Hay cerca de 100 MM€ en primas en juego y Marsh se suma a la puja. ¿De quién sería el cliente?",
+    "dato": "Estimación",
+    "fuente": "INESE, 29/12/2026",
+    "url": "https://www.inese.es/marsh-dentro-de-la-puja-de-santander-por-su-negocio-de-seguros-de-empresas/"
+   },
+   {
+    "t": "Kia abre su app a las ofertas de Mapfre",
+    "p": "El conductor podrá consultarlas según su nota al volante, de 65 a 100. Es voluntario y no garantiza rebaja. ¿Quién le aconsejaría si la oferta llega desde el coche?",
+    "dato": "Declarado",
+    "fuente": "Europa Press, 28/12/2026",
+    "url": "https://www.europapress.es/motor/sector-00644/noticia-kia-incorpora-espana-seguro-coche-basado-habitos-conduccion-traves-aplicacion-20261228134124.html"
+   },
+   {
+    "t": "Swipet cotiza seguros de mascotas en ChatGPT",
+    "p": "El cliente recibe precio e inicia la contratación en el chat. Swipet es correduría: el mediador también podría abrir puertas nuevas.",
+    "dato": "Declarado",
+    "fuente": "La Rula Digital, 29/12/2026",
+    "url": "https://laruladigital.es/startups/swipet-inicia-venta-seguros-mascotas-chatgpt-prepara-ronda-semilla/"
+   },
+   {
+    "t": "Söderberg & Partners entra en Red Mediaria",
+    "p": "A través de Grupo Galilea, toma el 40 % de una red de 14 corredurías. La cercanía local podría ganar músculo. ¿Conservaría su criterio?",
+    "dato": "Declarado",
+    "fuente": "SegurosNews, 30/12/2026",
+    "url": "https://segurosnews.com/news/soderberg-partners-entra-en-el-capital-de-las-14-corredurias-de-red-mediaria"
+   },
+   {
+    "t": "La IA se prueba mucho y decide poco",
+    "p": "El 80 % de las entidades españolas tiene proyectos. En Europa, según EIOPA, la IA solo decide en el 9 % de los procesos. El criterio humano seguiría siendo la diferencia.",
+    "dato": "Declarado",
+    "fuente": "elEconomista, 29/12/2026",
+    "url": "https://www.eleconomista.es/banca-finanzas/noticias/14040795/12/26/brecha-en-el-seguro-espanol-hasta-donde-puede-decidir-la-ia.html"
+   },
+   {
+    "t": "Quejas: el seguro mantiene su plazo de un mes",
+    "p": "Terminó la adaptación a la ley de atención a la clientela. Aseguradoras y corredores siguen su norma sectorial, no los 15 días hábiles generales. Responder antes podría fidelizar.",
+    "dato": "Verificado",
+    "fuente": "BOE, ley de 26/12/2025",
+    "url": "https://boe.es/buscar/pdf/2025/BOE-A-2025-26698-consolidado.pdf"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "semana": "Semana del 19 al 25 de diciembre",
+  "fecha": "2026-12-25",
+  "url": "/articulos/2026-12-25_actualidad-insurtech.html",
+  "titulo": "La IA ahorra, dicen; pero solo el 38 % la liga a resultados",
+  "lead": "Más de 150 corredores usan agentes de IA de Handle y Lipass registra por qué se recomienda cada póliza. Solo el 38 % liga su IA a resultados. ¿Quién aprueba y quién mide?",
+  "cierre": "Si la IA recomienda y automatiza, ¿quién aprobará, medirá y responderá si se equivoca? No es una predicción. Es una invitación a revisar el enfoque.",
+  "noticias": [
+   {
+    "t": "Handle: más de 150 corredores usan sus agentes de IA",
+    "p": "Declara 2,5 MM$ de valor contratado anualizado en seis meses, no ingresos cobrados. ¿Entraría la IA en la agenda del corredor antes que en su criterio?",
+    "dato": "Declarado",
+    "fuente": "Excélsior, 24-25/12/2026",
+    "url": "https://www.excelsior.com.mx/tecnologia/handle-logra-2-5-millones-dolares-seis-meses-con-mas-150-brokers-usando-agentes-ia"
+   },
+   {
+    "t": "Lipass anota por qué el mediador recomienda una póliza",
+    "p": "Recoge las necesidades del cliente y el motivo de la recomendación. El mediador elige el producto y su supervisor lo aprueba. ¿Probaría ese motivo quién respondió?",
+    "dato": "Declarado",
+    "fuente": "PR Times, 24-25/12/2026",
+    "url": "https://prtimes.com/main/html/rd/p/000000009.000170328.html"
+   },
+   {
+    "t": "Generali: la IA gestiona 100.000 solicitudes al mes",
+    "p": "Su director de datos en Italia dice que el 60 % de las liquidaciones de salud se automatiza. Cifra de la compañía. ¿Quién revisaría la excepción?",
+    "dato": "Declarado",
+    "fuente": "TPI, 18/12/2026",
+    "url": "https://www.tpi.it/economia/marco-siciliano-generali-ia-assicurazioni-202612181266235/"
+   },
+   {
+    "t": "Hanwha Life: 3.415 agentes de IA creados por empleados",
+    "p": "Los crearon con Copilot; el equipo actuarial hizo uno para verificar datos de pasivos. Con tantos agentes, ¿quién respondería de cada uno?",
+    "dato": "Declarado",
+    "fuente": "ETNews, 24/12/2026",
+    "url": "https://www.etnews.com/20261224000088"
+   },
+   {
+    "t": "Las fugas de datos, primera preocupación ante la IA agéntica",
+    "p": "El 32,7 % de 104 encuestados señala las fugas. La muestra no representa al sector. Un asistente con datos de clientes podría ampliar lo que hay que proteger.",
+    "dato": "Declarado",
+    "fuente": "GlobalData, 19-22/12/2026",
+    "url": "https://www.globaldata.com/media/insurance/insurers-identify-data-leakages-as-top-risk-of-agentic-ai-finds-globaldata/"
+   },
+   {
+    "t": "Infosys: el 84 % declara ahorros, el 38 % liga la IA a resultados",
+    "p": "Sondeo a 301 profesionales de 15 países. Declarar ahorros no es medir resultados. ¿Quién comprobaría que mejora el negocio y no solo el coste?",
+    "dato": "Declarado",
+    "fuente": "Infosys, 23/12/2026",
+    "url": "https://www.infosys.com/iki/research/insurance-tech-index-vol1.html"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "semana": "Semana del 12 al 18 de diciembre",
+  "fecha": "2026-12-18",
+  "url": "/articulos/2026-12-18_actualidad-insurtech.html",
+  "titulo": "Si el cliente pregunta a la IA, ¿quién responde por la respuesta?",
+  "lead": "Admiral y belairdirect ya cotizan en ChatGPT y la compra se completa en su web. Los supervisores recuerdan que la responsabilidad no se externaliza. El primer contacto podría empezar fuera de la aseguradora y del corredor; la firma, el control y la responsabilidad, por ahora, no.",
+  "cierre": "Si el primer contacto pasa a un asistente, ¿quién conservará la relación y quién responderá si se equivoca? No es una predicción. Es una invitación a revisar el enfoque.",
+  "noticias": [
+   {
+    "t": "Admiral cotiza el seguro de hogar en ChatGPT",
+    "p": "Un plugin cotiza hogar en el chat; la compra, en su web. Más de una cuarta parte usa IA al contratar, según un estudio que cita Admiral. El chat podría ser el primer escaparate.",
+    "dato": "Declarado",
+    "fuente": "Coverager, 17/12/2026",
+    "url": "https://coverager.com/admiral-launches-home-insurance-through-chatgpt/"
+   },
+   {
+    "t": "belairdirect cotiza el seguro de auto en ChatGPT",
+    "p": "Los conductores de Ontario cotizan en el chat y compran en su web. El patrón podría repetirse en más ramos.",
+    "dato": "Declarado",
+    "fuente": "Intact Financial, 11/12/2026",
+    "url": "https://www.newswire.ca/news-releases/belairdirect-becomes-first-canadian-auto-insurer-to-offer-auto-insurance-quoting-in-chatgpt-827986745.html"
+   },
+   {
+    "t": "MyChoice: la IA cotiza y el corredor cierra",
+    "p": "Su agente Reach deriva cada conversación a un corredor. Según la empresa, el 37,6 % de los contactos llegó fuera de horario. La IA podría llenar la agenda del corredor, no vaciarla.",
+    "dato": "Declarado",
+    "fuente": "Canadian Underwriter, 14/12/2026",
+    "url": "https://canadianunderwriter.ca/your-business/tech/new-ai-agent-keeps-brokers-in-the-insurance-sales-process/"
+   },
+   {
+    "t": "California debate cómo supervisar la IA",
+    "p": "El regulador reunió a la industria, un corredor y un reparador. Se habló de supervisión humana. No es una norma: ahí podría empezar a escribirse quién responde.",
+    "dato": "Verificado",
+    "fuente": "Claims Journal, 16/12/2026",
+    "url": "https://www.claimsjournal.com/news/national/2026/12/16/341873.htm"
+   },
+   {
+    "t": "AFM: la IA se externaliza, la responsabilidad no",
+    "p": "El supervisor neerlandés pide mantener el control de la IA, aunque se externalice. Cifra en torno al 70 % las que ya la usan. Contratar un asistente podría no librar de responder.",
+    "dato": "Verificado",
+    "fuente": "Certificeerwijzer, 11/12/2026",
+    "url": "https://certificeerwijzer.nl/en/news/afm-stelt-eisen-aan-regie-op-ai-in-verzekeringen-en-pensioenen/"
+   },
+   {
+    "t": "La IAIS ve nacer coberturas de IA",
+    "p": "Detecta exclusiones por IA generativa y primeras pólizas propias, pero la mayoría de las jurisdicciones carece de régimen de responsabilidad. Si el asistente se equivocara, ¿quién lo cubriría?",
+    "dato": "Verificado",
+    "fuente": "insuranceNEWS, 14/12/2026",
+    "url": "https://www.insurancenews.com.au/international/insurance-supervisors-focus-on-ai-and-cyber-risk"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "semana": "Semana del 5 al 11 de diciembre",
+  "fecha": "2026-12-11",
+  "url": "/articulos/2026-12-11_actualidad-insurtech.html",
+  "titulo": "Antes de que falle: ¿quién estaría comprobando el riesgo?",
+  "lead": "La IA entra en el correo del corredor y en el siniestro mientras supervisores y reaseguradoras buscan cómo ponerla a prueba. El caso FWU Life recordaría qué podría costar un riesgo mal explicado.",
+  "cierre": "Si el riesgo se automatiza, se acumula o se vende, ¿quién comprueba que se entiende y funciona antes de que falle? No es una predicción. Es una invitación a revisar el enfoque.",
+  "noticias": [
+   {
+    "t": "Brasil: AXA pone agentes de IA a leer el correo del corredor",
+    "p": "Entran entre 200 y 300 solicitudes de cotización al día, con dos o tres días de demora. AXA espera elevar las primas entre un 3 % y un 5 %, según el producto.",
+    "dato": "Declarado · Proyección",
+    "fuente": "Decision Report, 04/12/2026",
+    "url": "https://decisionreport.com.br/axa-aposta-em-agentes-de-ia-e-projeta-alta-de-3-a-5-nos-premios-com-resposta-mais-rapida-a-corretores/"
+   },
+   {
+    "t": "Guidewire lanza agentes que toman la declaración del siniestro",
+    "p": "Auto y hogar, por voz o chat, en 35 idiomas y con paso a una persona en cualquier momento. Aioi Nissay Dowa Nueva Zelanda figura como usuaria.",
+    "dato": "Declarado",
+    "fuente": "Guidewire (PR Newswire), 07/12/2026",
+    "url": "https://www.prnewswire.com/news-releases/guidewire-launches-concierge-a-family-of-ai-agents-that-handle-claims-intake-after-hours-and-during-volume-spikes-302958394.html"
+   },
+   {
+    "t": "Connecticut propone probar la IA de forma continua",
+    "p": "En suscripción y siniestros: detectar errores, frenar acciones no autorizadas y devolver el control a una persona. Es una guía en consulta hasta el 15/01/2027, sin nuevas obligaciones legales.",
+    "dato": "Verificado",
+    "fuente": "Insurance Business, 04/12/2026",
+    "url": "https://www.insurancebusinessmag.com/us/news/technology/connecticut-proposes-ongoing-testing-of-ai-in-underwriting-and-claims-599977.aspx"
+   },
+   {
+    "t": "La IAIS prepara una revisión mundial del riesgo de IA",
+    "p": "La asociación internacional de supervisores mirará cómo cambia el negocio asegurador y su exposición a responsabilidades por IA y ciber. Sin fecha publicada.",
+    "dato": "Verificado",
+    "fuente": "Insurance Journal (Bloomberg), 10/12/2026",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/10/895169.htm"
+   },
+   {
+    "t": "Aon y Munich Re buscan la acumulación ciber antes de que ocurra",
+    "p": "Proponen un método con más de 100 escenarios sistémicos, desde fallos de la nube hasta apagones. ¿Bastaría ya con el histórico y la intuición experta?",
+    "dato": "Declarado",
+    "fuente": "insuranceNEWS, 07/12/2026",
+    "url": "https://www.insurancenews.com.au/international/industry-giants-unite-to-model-cyber-accumulation-threat"
+   },
+   {
+    "t": "FWU Life en liquidación: hasta 40.000 afectados en España",
+    "p": "La OCU anima a reclamar y sostiene que OVB pudo vender sus «unit linked» sin informar bien del riesgo; cifra la media en unos 6.500 € (datos de sus socios, 2026). La DGSFP ha abierto un correo de atención.",
+    "dato": "Estimación",
+    "fuente": "OCU, 04/12/2026",
+    "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/inversionesquiebra031226"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "semana": "Semana del 28 de noviembre al 4 de diciembre",
+  "fecha": "2026-12-04",
+  "url": "/articulos/2026-12-04_actualidad-insurtech.html",
+  "titulo": "El agente de IA ya llega al cliente. ¿Quién respondería por él?",
+  "lead": "El agente de IA pasa de la trastienda al negocio y a la relación con el cliente. Reguladores, mercado y clientes preguntan por lo mismo: permiso, límites, responsabilidad y confianza.",
+  "cierre": "Cuando un agente atiende, asesora o actúa ante el cliente, ¿quién responde por él? No es una predicción. Es una invitación a revisar el enfoque.",
+  "noticias": [
+   {
+    "t": "La FCA británica avisa: el agente de IA también necesita permiso",
+    "p": "Si ejerce una actividad regulada sin autorización, el proveedor puede, en ciertas circunstancias, incurrir en delito. La FCA no precisa cómo lo aplica al seguro. Meta ya ofrece renovar el del coche, con pago aprobado por el usuario.",
+    "dato": "Verificado",
+    "fuente": "Insurance Business, 30/11/2026",
+    "url": "https://www.insurancebusinessmag.com/uk/news/technology/ai-agents-want-to-handle-your-customers-renewals--who-are-they-really-working-for-599236.aspx"
+   },
+   {
+    "t": "Nueva York pregunta cómo controlar la IA agéntica ante el cliente",
+    "p": "El supervisor financiero consulta sobre usos, datos, acciones del agente, controles y ciberseguridad. Es una petición de información, no una norma.",
+    "dato": "Verificado",
+    "fuente": "DFS de Nueva York, 03/12/2026",
+    "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203"
+   },
+   {
+    "t": "Brasil: el agente de Allianz resuelve cerca de la mitad de la atención digital",
+    "p": "Según Allianz, en septiembre de 2026 resolvió cerca del 50 % sin traspaso a una persona; proyecta llegar al 60 % en diciembre. Actúa dentro de procedimientos definidos.",
+    "dato": "Declarado · Proyección",
+    "fuente": "Coletivo Tech, 03/12/2026",
+    "url": "https://coletivo.tech/noticias/allianz-atendimento-digital-ia-generativa/"
+   },
+   {
+    "t": "Markel pone un agente de IA a preparar la suscripción de guerra marítima",
+    "p": "Reúne datos del buque y del viaje, términos de la póliza y documentación para valorar travesías por zonas de alto riesgo. Según la compañía, la decisión sigue en manos del suscriptor.",
+    "dato": "Declarado",
+    "fuente": "Global Reinsurance, 01/12/2026",
+    "url": "https://www.globalreinsurance.com/home/markel-launches-ai-powered-marine-war-underwriting-tool/1460479.article"
+   },
+   {
+    "t": "El 58 % confía poco o nada en la IA de bancos y aseguradoras",
+    "p": "El 68 % acude antes a una persona cuando tiene un problema y solo el 8 % seguiría a la IA sin consultar (II Barómetro Qaracter, 2026, 1.000 casos).",
+    "dato": "Declarado",
+    "fuente": "SegurosNews, 04/12/2026",
+    "url": "https://segurosnews.com/news/seis-de-cada-diez-clientes-desconfian-del-uso-que-banca-y-seguros-haran-de-la-ia"
+   },
+   {
+    "t": "Lloyd’s prepara para 2027 un escenario extremo de riesgo de IA",
+    "p": "Medirá la acumulación de riesgo y revisará qué pólizas vigentes cubren responsabilidades por IA, con el ciber como foco principal. Aún no hay resultados.",
+    "dato": "Verificado",
+    "fuente": "ProgramBusiness, 30/11/2026",
+    "url": "https://programbusiness.com/news/lloyds-to-test-ai-liability-exposure-with-extreme-disaster-scenario-in-2027/"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "semana": "Semana del 21 al 27 de noviembre",
+  "fecha": "2026-11-27",
+  "url": "/articulos/2026-11-27_actualidad-insurtech.html",
+  "titulo": "La IA ya genera siniestros y pólizas propias. ¿Quién paga cuando falla?",
+  "lead": "Seis noticias, un mismo pulso: la IA deja de ser solo herramienta y empieza a causar pérdidas, encadenar riesgos y ser producto asegurable.",
+  "cierre": "Si la IA ya provoca siniestros y tiene póliza propia, ¿sabemos qué contrato responde cuando falla y quién se lo explica al asegurado? No es una predicción. Es una invitación a revisar el enfoque.",
+  "noticias": [
+   {
+    "t": "Los ciberataques potenciados por IA disparan los siniestros en Japón",
+    "p": "En octubre, Tokio Marine recibió unas tres veces sus avisos habituales de ciberseguro, y Sompo, 2,5 veces su media. Aún no hay golpe significativo en resultados, aunque Tokio Marine espera «algún impacto» en el ejercicio.",
+    "dato": "Verificado",
+    "fuente": "Insurance Journal, 20/11/2026",
+    "url": "https://www.insurancejournal.com/news/international/2026/11/20/893239.htm"
+   },
+   {
+    "t": "Zurich y St. Gallen: un fallo de IA podría contagiar a muchas empresas",
+    "p": "Sistemas distintos podrían fallar juntos si comparten proveedores, datos o arquitectura; cambiar de proveedor quizá no diversifique. ¿Cómo se suscribe una pérdida correlacionada?",
+    "dato": "Declarado",
+    "fuente": "Zurich, 23/11/2026",
+    "url": "https://www.zurich.com/media/news-releases/2026/2026-1123-01"
+   },
+   {
+    "t": "México ya vende seguros contra errores de agentes de IA",
+    "p": "Harbor cubre transferencias erróneas por alucinaciones, información falsa a clientes y filtraciones del propio agente. Según la empresa, la prima iría del 1 % al 5 % de la suma asegurada.",
+    "dato": "Estimación",
+    "fuente": "Expansión, 24/11/2026",
+    "url": "https://expansion.mx/tecnologia/2026/11/24/seguros-errores-inteligencia-artificial-cuanto-cuestan"
+   },
+   {
+    "t": "¿Quién paga cuando la IA, y no una persona, causa la pérdida?",
+    "p": "En RIMS Canada, corredores y aseguradoras admitieron que no siempre está claro qué póliza responde: producto, ciber o responsabilidad.",
+    "dato": "Debate sectorial",
+    "fuente": "Canadian Underwriter, 26/11/2026",
+    "url": "https://canadianunderwriter.ca/news/who-pays-when-ai-not-a-person-causes-the-loss/"
+   },
+   {
+    "t": "EIOPA propone cinco principios para el uso de datos en el seguro",
+    "p": "Acceso sin excluir a los de mayor riesgo, resultados justos y asequibles, transparencia, solidez prudencial y avance seguro. Es propuesta de un grupo consultivo, no norma.",
+    "dato": "Verificado",
+    "fuente": "EIOPA, 24/11/2026",
+    "url": "https://www.eiopa.europa.eu/eiopas-consultative-expert-group-data-use-puts-forward-key-principles-responsible-data-use-insurance-2026-11-24_en"
+   },
+   {
+    "t": "Nueva Zelanda: la IA de ACC señala indemnizaciones que podrían suspenderse",
+    "p": "Según ACC, ha marcado 2.177 reclamaciones para revisión humana desde junio (el artículo cita también 2.117). Un abogado cree que muchos afectados no sabrían que intervino una IA.",
+    "dato": "Declarado",
+    "fuente": "RNZ, 26/11/2026",
+    "url": "https://www.rnz.co.nz/news/politics/2775506/acc-s-fully-operational-ai-tool-is-finding-claimants-for-staff-to-consider-removing-from-its-books"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "semana": "Semana del 14 al 20 de noviembre",
+  "fecha": "2026-11-20",
+  "url": "/articulos/2026-11-20_actualidad-mundo-seguro.html",
+  "titulo": "Los reguladores fijan las reglas de la IA en el seguro mientras el mercado sigue vendiendo",
+  "lead": "Seis noticias, un mismo pulso: la IA ya se distribuye y trabaja en el seguro, y los reguladores empiezan a delimitar qué debe demostrarse.",
+  "cierre": "Si los reguladores piden pruebas y los agentes ya trabajan en distribución, suscripción y siniestros, ¿qué debería poder demostrar una aseguradora cuando una máquina decide? No es una predicción. Es una invitación a revisar el enfoque.",
+  "noticias": [
+   {
+    "t": "NAIC aprueba su herramienta de evaluación de IA",
+    "p": "El suplemento de examen v7.0 se aprobó en Dallas y mantiene los modelos de tarificación dentro del perímetro, pese a las objeciones de la industria. Su despliegue se definirá en 2027.",
+    "dato": "Verificado",
+    "fuente": "Digital Insurance, 17/11/2026",
+    "url": "https://www.dig-in.com/news/pricing-models-to-stay-in-ai-review-naic-rejects-industry-bid"
+   },
+   {
+    "t": "Minnesota recuerda que las decisiones con IA deben cumplir la ley",
+    "p": "Un boletín del regulador advierte a las aseguradoras de que usar IA no las exime de las normas contra prácticas desleales. ¿Bastará con cumplir la norma, o habrá que explicar cada decisión automatizada?",
+    "dato": "Verificado",
+    "fuente": "PropertyCasualty360, 17/11/2026",
+    "url": "https://propertycasualty360.com/fcs/2026/11/17/minnesota-guidance-on-use-of-ai-systems/"
+   },
+   {
+    "t": "Slice lleva el seguro a los asistentes de IA del corredor",
+    "p": "La MGA neoyorquina activa su integración vía servidor MCP: agentes y corredores pueden operar con sus productos de especialidad sin salir de ChatGPT o Claude. Anuncio de la empresa, sin cifras de uso.",
+    "dato": "Declarado",
+    "fuente": "Business Wire, 16/11/2026",
+    "url": "https://www.businesswire.com/news/home/20261116911583/en/Slice-Brings-Insurance-Into-AI-Tools-Brokers-Already-Use"
+   },
+   {
+    "t": "Delegance incorpora servicios de seguros de empresa a ChatGPT",
+    "p": "Sus clientes pueden consultar pólizas, seguir cotizaciones y emitir certificados. La contratación, los cambios y los pagos siguen en manos de la correduría.",
+    "dato": "Declarado",
+    "fuente": "Coverager, 16/11/2026",
+    "url": "https://coverager.com/delegance-adds-business-insurance-servicing-to-chatgpt/"
+   },
+   {
+    "t": "Generali espera que la IA aporte más de 220 MM$ a su resultado de 2026",
+    "p": "La compañía acelera su uso en tarificación, suscripción, siniestros y operaciones. Es una previsión de la aseguradora, no un resultado.",
+    "dato": "Proyección",
+    "fuente": "Seguro Visión, 19/11/2026",
+    "url": "https://www.segurovision.com/post/italia-generali-espera-que-la-inteligencia-artificial-aporte-m%C3%A1s-de-us-220-millones-a-su-resultado"
+   },
+   {
+    "t": "Aon y Swiss Re Corporate Solutions lanzan conectividad digital de siniestros",
+    "p": "El intercambio directo de información y documentos se canaliza a través de Aon Claims Copilot, con primer despliegue en siniestros de propiedad en Australia.",
+    "dato": "Declarado",
+    "fuente": "Aon, 18/11/2026",
+    "url": "https://aon.mediaroom.com/2026-11-18-Aon-and-Swiss-Re-Corporate-Solutions-Launch-Digital-Claims-Connectivity-to-Accelerate-Claims-Resolutions"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "semana": "Semana del 4 al 13 de noviembre",
+  "fecha": "2026-11-14",
+  "url": "/articulos/2026-11-14_actualidad-insurtech.html",
+  "titulo": "La IA ya prepara, cotiza y asegura. ¿Quién firma?",
+  "lead": "Seis noticias, un mismo patrón: la inteligencia artificial pasa de herramienta a canal y a riesgo asegurable. Casi siempre, sin embargo, un humano autorizado conserva la responsabilidad final.",
+  "cierre": "Si agentes, asistentes y pólizas de IA avanzan a la vez, ¿está el sector preparado para definir quién responde cuando algo falla? No es una predicción. Es una invitación a revisar el enfoque.",
+  "noticias": [
+   {
+    "t": "Ancep capta 8,5 MM$ para agentes de correduría",
+    "p": "Creandum lidera la ronda de la startup londinense. Sus agentes preparan documentación y solicitudes a aseguradoras; el corredor autorizado conserva la responsabilidad de formalizar la cobertura. ¿Y si el valor del corredor se desplazara hacia supervisar?",
+    "dato": "Verificado",
+    "fuente": "tech.eu, 10/11/2026",
+    "url": "https://tech.eu/2026/11/10/creandum-leads-85m-funding-for-ancep-to-turn-overlooked-insurance-risks-into-revenue/"
+   },
+   {
+    "t": "Cowbell anuncia una póliza independiente de responsabilidad por IA",
+    "p": "Dirigida a pymes de EE.UU., está prevista para el 1 de enero de 2027, mediante corredores mayoristas y en régimen non-admitted. Las coberturas dependerán de la definición de incidente de IA y de las exclusiones. Aún no está a la venta.",
+    "dato": "Proyección",
+    "fuente": "PR Newswire, 10/11/2026",
+    "url": "https://www.prnewswire.com/news-releases/cowbell-launches-standalone-ai-liability-insurance-for-us-smes-302934505.html"
+   },
+   {
+    "t": "VIU by HUB lleva la comparación de seguros a ChatGPT",
+    "p": "Ofrece cotizaciones de hogar y auto de múltiples aseguradoras en 48 estados de EE.UU.; un asesor autorizado cierra la póliza. El asistente conversacional empieza a ser un punto de entrada.",
+    "dato": "Verificado",
+    "fuente": "PR Newswire, 11/11/2026",
+    "url": "https://www.prnewswire.com/news-releases/hub-internationals-viu-by-hub-launches-first-of-its-kind-home-and-auto-insurance-shopping-plugin-in-chatgpt-302935747.html"
+   },
+   {
+    "t": "Sapiens implantará sistemas e IA en cuatro aseguradoras filipinas",
+    "p": "Quickway Holdings firma un acuerdo SaaS de cinco años para adoptar conjuntamente P&C Foundation, SapiensAIP y Sapiens Brain. La IA llega ya integrada en el núcleo del sistema.",
+    "dato": "Verificado",
+    "fuente": "Enterprise Times, 13/11/2026",
+    "url": "https://www.enterprisetimes.co.uk/2026/11/13/philippine-insurance-group-signs-five-year-saas-agreement-covering-core-systems-and-insurance-native-ai-across-four-non-life-insurers/"
+   },
+   {
+    "t": "SurancePlus tokeniza riesgo de reaseguro de un tercero",
+    "p": "Emite unos 6,3 MM$ ligados al programa de catástrofe de HCI Group mediante Solana. La participación de inversores independientes sigue siendo reducida: ¿innovación de mercado o de formato?",
+    "dato": "Verificado (aprox.)",
+    "fuente": "Insurance Business, 11/11/2026",
+    "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/suranceplus-tokenizes-thirdparty-reinsurance-risk-in-structural-first-596938.aspx"
+   },
+   {
+    "t": "Milo prepara su expansión europea y seguros para gatos en 2027",
+    "p": "La insurtech barcelonesa de mascotas comunica 4 MM€ en primas y más de 10.000 clientes en su primer año. Su objetivo de 19 MM€ para 2027 es una previsión, no un resultado.",
+    "dato": "Declarado",
+    "fuente": "Proyección 2027Empresa Exterior, 09/11/2026",
+    "url": "https://empresaexterior.com/la-insurtech-milo-prepara-su-salto-a-europa/"
+   }
+  ]
+ }
+]

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El pulso del seguro</title>
+<meta name="description" content="Seis noticias del seguro cada semana, con su fuente y una pregunta abierta. Instálala en el móvil, sin registro.">
+<link rel="canonical" href="https://hub.communityofinsurance.com/pulso/">
+<meta property="og:title" content="El pulso del seguro, en tu móvil">
+<meta property="og:description" content="Seis noticias del seguro cada semana, con su fuente y una pregunta abierta. Sin registro.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hub.communityofinsurance.com/pulso/">
+<meta property="og:image" content="https://hub.communityofinsurance.com/pulso/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#002855">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="El pulso">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Krub:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="/medicion.js"></script>
+<style>
+:root{color-scheme:light dark;--navy:#002855;--red:#e5352a;--coral:#ff977e;--teal:#167f9c;--bg:light-dark(#f3f5f7,#001a38);--card:light-dark(#fff,#0b2f5a);--ink:light-dark(#14263b,#f1f5f9);--soft:light-dark(#526173,#b3c3d4);--line:light-dark(#d5dce3,#285079);--link:light-dark(#00618a,#8fd6cb);--act:light-dark(#002855,#ff977e);--on:light-dark(#fff,#002855)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Krub,Arial,sans-serif;overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2;text-wrap:balance}
+.w{max-width:760px;margin:auto;padding-inline:20px}
+button,.b{font:600 16px/1.2 Krub,Arial,sans-serif;min-height:46px;padding:11px 18px;border-radius:6px;border:1.5px solid var(--act);background:var(--act);color:var(--on);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.b2{background:transparent;color:var(--act)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+[hidden]{display:none!important}
+#ii-cookies-open{display:none;bottom:calc(78px + env(safe-area-inset-bottom))!important;min-height:0}body[data-v=avisos]{padding-bottom:calc(130px + env(safe-area-inset-bottom))}body[data-v=avisos] #ii-cookies-open{display:block}#ii-cookies{bottom:calc(82px + env(safe-area-inset-bottom))!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--navy);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 0 0;border-bottom:7px solid;border-image:linear-gradient(90deg,var(--red) 34%,var(--coral) 34% 67%,var(--teal) 67%) 1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.top b{font-size:clamp(25px,6.6vw,38px);line-height:1.1}.top img{width:92px;height:auto}
+#wk{color:var(--coral);font-weight:600;font-size:15px;margin-top:4px}
+#ecg{display:block;width:100%;max-width:660px;margin:6px auto 0;overflow:visible}
+#ecg g{cursor:pointer;outline:0}#ecg path{fill:none;stroke:#54779c;stroke-width:2.4;stroke-linejoin:round;transition:stroke .3s}
+#ecg circle{fill:var(--navy);stroke:var(--coral);stroke-width:1.6;transition:fill .3s}#ecg text{font:700 13px Krub,Arial;fill:var(--coral);text-anchor:middle}
+#ecg .r path{stroke:var(--red)}#ecg .r circle{fill:var(--coral)}#ecg .r text{fill:var(--navy)}#ecg .on circle{stroke:#fff;stroke-width:2.8}#ecg g:focus-visible circle{stroke:#fff;stroke-width:4}
+#cnt{text-align:center;font-size:14px;color:#cfdbe8;padding:2px 0 12px}
+</style>
+<header><div class="w"><div class="top"><b>El pulso del seguro</b><img src="logo.png" alt="Community of Insurance" width="92" height="40"></div><p id="wk">Cargando la última entrega…</p>
+<svg id="ecg" viewBox="0 0 360 92" role="group" aria-label="Seis latidos, uno por noticia"></svg><p id="cnt" aria-live="polite"></p></div></header>
+<main>
+<style>
+section{padding-top:24px}#v-hoy h1,.w>h1{font-size:clamp(25px,6.4vw,36px);margin-bottom:10px}.lead{color:var(--soft);max-width:62ch}
+#deck{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px max(20px,calc((100vw - 720px)/2)) 12px;scrollbar-width:none}#deck::-webkit-scrollbar{display:none}
+.c{flex:0 0 min(88%,560px);scroll-snap-align:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.c h2{font-size:clamp(21px,5.6vw,27px)}.c p{font-size:17px}.meta{font-size:14px!important;color:var(--soft);margin-top:auto}.meta b{color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px}.row>*{flex:1 1 130px}
+.end{background:var(--navy);color:#fff;border-color:var(--navy)}.end h2{color:var(--coral);font-size:20px}.end p{font-size:20px;line-height:1.4}.end button,.end .b{border-color:var(--coral);background:var(--coral);color:var(--navy)}.end .b2{background:transparent;color:#fff;border-color:#fff}
+.nav{display:flex;justify-content:center;gap:12px;padding-bottom:20px}
+</style>
+<section id="v-hoy"><div class="w"><h1 id="ti"></h1><p class="lead" id="le"></p></div><div id="deck" tabindex="0" aria-label="Las seis noticias"></div><div class="nav"><button class="b2" id="prev">Anterior</button><button id="next">Siguiente</button></div></section>
+<style>
+#q{width:100%;font:16px Krub,Arial;padding:12px 14px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);margin:12px 0 4px}
+.e{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.e small{color:var(--soft);font-size:14px}.e h2{font-size:20px;margin:2px 0}.e p{font-size:15px;color:var(--link)}
+</style>
+<section id="v-entregas" hidden><div class="w"><h1>Todas las entregas</h1><label for="q" class="lead">Busca un tema, una compañía o un país</label><input id="q" type="search" autocomplete="off" placeholder="Por ejemplo: Allianz, corredor, México"><div id="lista"></div></div></section>
+<style>
+.inv{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;margin-top:20px;display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center}.inv img{width:100%;border-radius:6px;display:block}.inv h2,.bl h2{font-size:21px;margin-bottom:8px}.inv p{margin-bottom:16px}
+.bl{padding:22px 0;border-bottom:1px solid var(--line)}.bl p,.bl ol{color:var(--soft);margin:0 0 14px;max-width:62ch}.bl ol{padding-left:22px}.bl .row{max-width:480px}
+@media(max-width:560px){.inv{grid-template-columns:1fr}.inv img{max-width:210px;margin:auto}}
+</style>
+<section id="v-invitar" hidden><div class="w"><h1>¿A quién le vendría bien?</h1><p class="lead">Piensa en un colega que no tiene tiempo de leerlo todo. Seis noticias, con su fuente, en un par de minutos.</p><div class="inv"><img src="qr.svg" alt="Código QR para abrir El pulso del seguro"><div><h2>Que apunte aquí con su cámara</h2><p>O envíale el enlace. No tiene que registrarse para leer.</p><button id="invita">Enviar invitación</button></div></div></div></section>
+<section id="v-avisos" hidden><div class="w"><h1>Que no se te pase ninguna</h1>
+<div class="bl" id="inst"><h2>Ponla en tu pantalla de inicio</h2><div id="ayuda"></div><button id="instala" hidden>Instalar la app</button></div>
+<div class="bl"><h2>Un recordatorio cada viernes</h2><p>Viernes a las 17:00, hora de Madrid. Tu calendario te avisa; no nos das ningún dato.</p><div class="row"><a class="b" id="ics" href="pulso.ics">Apple u Outlook</a><a class="b b2" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Leer%20El%20pulso%20del%20seguro&amp;dates=20270108T170000/20270108T170500&amp;ctz=Europe/Madrid&amp;recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DFR&amp;details=https%3A%2F%2Fhub.communityofinsurance.com%2Fpulso%2F">Google Calendar</a></div></div>
+<div class="bl"><h2>La newsletter de Insur·Insights</h2><p>Los artículos y análisis de la comunidad, en LinkedIn.</p><a class="b b2" target="_blank" rel="noopener" href="https://www.linkedin.com/newsletters/insur-insights-6904496542087274496">Suscribirme en LinkedIn</a></div>
+<div class="bl"><h2>Insur·Insights, El seguro que viene</h2><p>Informes, opinión y Líderes en acción.</p><a class="b b2" href="https://hub.communityofinsurance.com/">Ir al hub</a></div></div></section>
+</main>
+<style>
+nav{position:fixed;inset:auto 0 0;background:var(--navy);padding-bottom:env(safe-area-inset-bottom);z-index:5}nav div{display:flex;max-width:760px;margin:auto}
+nav a{flex:1;color:#cfdbe8;text-decoration:none;text-align:center;font-weight:600;font-size:15px;padding:20px 2px 17px;border-top:4px solid transparent}nav a[aria-current]{color:#fff;border-color:var(--coral)}
+dialog{border:0;border-radius:12px;background:var(--card);color:var(--ink);padding:22px;width:min(92vw,420px)}dialog::backdrop{background:#001428b3}dialog h2{font-size:20px;margin-bottom:8px}dialog p{color:var(--soft);font-size:15px;margin-bottom:14px}dialog .row{display:grid;grid-template-columns:1fr 1fr}
+#msg{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:90vw;background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:6px;z-index:9;font-weight:600}
+</style>
+<nav aria-label="Secciones"><div><a href="#hoy">Hoy</a><a href="#entregas">Entregas</a><a href="#invitar">Invitar</a><a href="#avisos">Avisos</a></div></nav>
+<dialog id="sh" aria-labelledby="sht"><h2 id="sht">Compartir</h2><p id="shx"></p><div class="row"><a class="b" id="wa" target="_blank" rel="noopener">WhatsApp</a><a class="b" id="li" target="_blank" rel="noopener">LinkedIn</a><button class="b2" id="cp">Copiar</button><button class="b2" id="cl">Cerrar</button></div></dialog>
+<div id="msg" role="status" hidden></div>
+<script>
+{
+const HUB='https://hub.communityofinsurance.com', enHub=location.origin===HUB;
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/(\d) %/g,'$1\u00a0%').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const seguro=u=>/^https?:\/\//.test(u)?u:HUB;
+const mide=(n,p)=>{try{window.gtag&&window.gtag('event',n,p||{})}catch(e){}};
+let E=[],act=null,pos=0,leidas={},prompt_=null,crono;
+try{leidas=JSON.parse(localStorage.getItem('pulso-leidas'))||{}}catch(e){}
+const avisa=t=>{$('msg').textContent=t;$('msg').hidden=false;clearTimeout(crono);crono=setTimeout(()=>$('msg').hidden=true,3200)};
+
+/* ---- Compartir ---- */
+const conUtm=(u,m)=>u+(u.includes('?')?'&':'?')+'utm_source=app_pulso&utm_medium='+m;
+async function comparte(texto,url,tipo){
+  url=conUtm(url,tipo);mide('pulso_compartir',{tipo});
+  if(enHub&&navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({text:texto,url});return}catch(e){if(e.name==='AbortError')return}}
+  $('shx').textContent=texto;$('wa').href='https://wa.me/?text='+encodeURIComponent(texto+'\n'+url);
+  $('li').href='https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(url);
+  $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(texto+'\n'+url);avisa('Copiado. Ya puedes pegarlo.')}catch(e){avisa('No se ha podido copiar.')}$('sh').close()};
+  $('sh').showModal();
+}
+$('cl').onclick=()=>$('sh').close();
+$('invita').onclick=()=>comparte('Sigo El pulso del seguro: seis noticias del sector cada semana, con su fuente. Creo que te puede interesar.',HUB+'/pulso/','invitar');
+
+/* ---- Entrega ---- */
+const Y=[30,20,36,16,28,22];
+function latidos(){
+  const L=leidas[act.n]||[];
+  $('ecg').innerHTML=Y.map((y,i)=>{const x=i*60;return `<g data-i="${i}" role="button" tabindex="0" class="${L.includes(i)?'r ':''}${i===pos?'on':''}" aria-label="Noticia ${i+1}: ${esc(act.noticias[i].t)}"><rect x="${x}" width="60" height="92" fill="transparent"/><path d="M${x},68h12l5,-4l4,4l4,6L${x+31},${y}L${x+37},86L${x+43},68l6,-5l5,5H${x+60}"/><circle cx="${x+31}" cy="${y}" r="11.5"/><text x="${x+31}" y="${y+4.6}">${i+1}</text></g>`}).join('');
+  $('cnt').textContent=L.length>=6?'Las seis leídas. ¿A quién se lo enviarías?':`${L.length} de 6 leídas`;
+}
+function lee(i){pos=i;if(i<6){const L=leidas[act.n]=leidas[act.n]||[];if(!L.includes(i)){L.push(i);if(L.length===6)mide('pulso_completa',{entrega:act.n});try{localStorage.setItem('pulso-leidas',JSON.stringify(leidas))}catch(e){}}}
+  latidos();$('prev').disabled=i===0;$('next').disabled=i===6;$('prev').style.opacity=i===0?.4:1;$('next').style.opacity=i===6?.4:1}
+const ve=i=>{const d=$('deck'),c=d.children[Math.max(0,Math.min(6,i))];d.scrollTo({left:c.offsetLeft-(d.clientWidth-c.clientWidth)/2,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+function abre(e){
+  act=e;pos=0;$('wk').textContent=`${e.semana}. Entrega nº ${e.n}`;$('ti').textContent=e.titulo;$('le').textContent=e.lead;
+  $('deck').innerHTML=e.noticias.map((x,i)=>`<article class="c"><h2>${esc(x.t)}</h2><p>${esc(x.p)}</p><p class="meta"><b>${esc(x.dato)}</b>. ${esc(x.fuente)}</p><div class="row"><a class="b" target="_blank" rel="noopener" href="${esc(seguro(x.url))}">Leer la fuente</a><button class="b2" data-s="${i}">Compartir</button></div></article>`).join('')
+  +`<article class="c end"><h2>Pregunta abierta</h2><p>${esc(e.cierre)}</p><div class="row" style="margin-top:auto"><button data-s="6">Compartir la entrega</button><a class="b b2" href="${HUB+esc(e.url)}">Ver en el hub</a></div></article>`;
+  $('deck').scrollLeft=0;lee(0);
+}
+$('deck').addEventListener('scroll',()=>{const d=$('deck'),m=d.scrollLeft+d.clientWidth/2;let k=0,b=1e9;[...d.children].forEach((c,i)=>{const z=Math.abs(c.offsetLeft+c.clientWidth/2-m);if(z<b){b=z;k=i}});if(k!==pos)lee(k)},{passive:true});
+$('deck').addEventListener('click',v=>{const b=v.target.closest('[data-s]');if(!b)return;const i=+b.dataset.s,u=HUB+act.url;comparte(i<6?`${act.noticias[i].t}. ${act.noticias[i].p}\n\nLo he leído en El pulso del seguro:`:`${act.titulo}\n\nEl pulso del seguro, entrega nº ${act.n}:`,u,i<6?'noticia':'entrega')});
+$('deck').addEventListener('keydown',v=>{if(v.target!==$('deck'))return;if(v.key==='ArrowRight'){v.preventDefault();ve(pos+1)}if(v.key==='ArrowLeft'){v.preventDefault();ve(pos-1)}});
+$('prev').onclick=()=>ve(pos-1);$('next').onclick=()=>ve(pos+1);
+const toca=v=>{const g=v.target.closest('g');if(!g)return;if(v.type==='keydown'&&v.key!=='Enter'&&v.key!==' ')return;v.preventDefault();const i=+g.dataset.i;if($('v-hoy').hidden){location.hash='entrega-'+act.n;setTimeout(()=>ve(i),80)}else ve(i)};
+$('ecg').addEventListener('click',toca);$('ecg').addEventListener('keydown',toca);
+
+/* ---- Archivo ---- */
+const llano=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function lista(){
+  const q=llano($('q').value.trim());
+  const h=E.map(e=>{const a=q?e.noticias.filter(x=>llano(x.t+' '+x.p+' '+x.fuente).includes(q)):[];
+    if(q&&!a.length&&!llano(e.titulo+' '+e.lead).includes(q))return'';
+    return `<a class="e" href="#entrega-${e.n}"><small>Entrega nº ${e.n}. ${esc(e.semana)}</small><h2>${esc(e.titulo)}</h2>${a.map(x=>`<p>${esc(x.t)}</p>`).join('')}</a>`}).join('');
+  $('lista').innerHTML=h||'<p class="lead" style="padding:20px 0">Aún no hemos publicado nada con esas palabras. Prueba con otra más corta.</p>';
+}
+$('q').addEventListener('input',lista);
+
+/* ---- Navegación ---- */
+function ruta(){
+  if(!E.length)return;
+  const h=location.hash.slice(1),m=h.match(/^entrega-(\d+)$/);let v=['entregas','invitar','avisos'].includes(h)?h:'hoy';
+  document.body.dataset.v=v;
+  document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!=='v-'+v);
+  if(v==='hoy'){const e=(m&&E.find(x=>x.n===+m[1]))||E[0];abre(e);if(e!==E[0])v='entregas'}
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  scrollTo(0,0);
+}
+addEventListener('hashchange',ruta);
+
+/* ---- Instalación y calendario ---- */
+const ios=/iPhone|iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+$('ayuda').innerHTML=ios?'<ol><li>Abre esta página en Safari.</li><li>Toca Compartir.</li><li>Elige «Añadir a pantalla de inicio».</li></ol>':'<p>En iPhone: Safari, Compartir y «Añadir a pantalla de inicio». En Android: menú de Chrome e «Instalar aplicación».</p>';
+if(matchMedia('(display-mode:standalone)').matches||navigator.standalone)$('inst').hidden=true;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();prompt_=e;$('instala').hidden=false});
+$('instala').onclick=()=>{if(prompt_){prompt_.prompt();prompt_=null;$('instala').hidden=true}};
+addEventListener('appinstalled',()=>{mide('pulso_instalar');$('inst').hidden=true});
+$('ics').addEventListener('click',e=>{if(!enHub){e.preventDefault();avisa('Funcionará cuando la app esté en el hub.')}else mide('pulso_calendario')});
+
+/* ---- Datos: archivo base y, en el hub, las entregas nuevas que anuncie el sitemap ---- */
+function interpreta(h,ruta_){
+  const d=new DOMParser().parseFromString(h,'text/html'),t=(r,s)=>(r.querySelector(s)?.textContent||'').trim().replace(/\s+/g,' ');
+  const w=t(d,'.ii-week'),n=+(w.match(/nº\s*(\d+)/)||[])[1];
+  const N=[...d.querySelectorAll('.ii-item')].map(x=>{const m=x.querySelector('.ii-meta'),dato=t(x,'.ii-tag');return{t:t(x,'h2'),p:t(x,'h2 + p'),dato,fuente:(m?.textContent||'').replace(dato,'').split('·')[0].trim(),url:x.querySelector('.ii-meta a')?.href||''}});
+  if(!n||N.length!==6)return null;
+  return{n,semana:w.split(' ·')[0],fecha:ruta_.match(/\d{4}-\d\d-\d\d/)[0],url:ruta_,titulo:t(d,'h1'),lead:t(d,'.ii-lead'),cierre:t(d,'.ii-close p').replace(/^Pregunta abierta\.\s*/,''),noticias:N};
+}
+async function nuevas(){
+  const s=await(await fetch('/sitemap.xml',{cache:'no-cache'})).text();
+  const R=[...new Set(s.match(/\/articulos\/\d{4}-\d\d-\d\d_actualidad-[\w-]+\.html/g)||[])].filter(u=>!E.some(e=>e.url===u));
+  const X=(await Promise.all(R.map(async u=>{try{const r=await fetch(u);return r.ok?interpreta(await r.text(),u):null}catch(e){return null}}))).filter(Boolean);
+  if(X.length){E=[...X,...E].sort((a,b)=>b.n-a.n);lista();if(!location.hash||location.hash==='#hoy')ruta()}
+}
+fetch('entregas.json').then(r=>r.json()).then(d=>{E=d;lista();ruta();if(/^https?:$/.test(location.protocol)&&(enHub||/^(localhost|127\.)/.test(location.hostname)))nuevas().catch(()=>{})})
+ .catch(()=>{$('wk').textContent='No se han podido cargar las noticias. Comprueba la conexión y vuelve a abrir la app.'});
+if(enHub&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+}
+</script>
+</body>
+</html>
