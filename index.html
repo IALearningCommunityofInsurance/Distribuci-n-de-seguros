@@ -16,7 +16,7 @@
 <meta name="twitter:image" content="https://hub.communityofinsurance.com/Insur-Insights.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Krub:wght@500;600;700&display=swap" rel="stylesheet">
 <script src="/medicion.js"></script>
 <style>
   :root {
@@ -66,6 +66,25 @@
   .stat { border-left: 2px solid rgba(255,255,255,0.45); padding-left: 1rem; }
   .stat-num { font-family: 'Lora', serif; font-size: 1.8rem; font-weight: 700; color: white; line-height: 1; }
   .stat-label { font-size: 0.75rem; color: rgba(255,255,255,0.90); margin-top: 0.25rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+  /* PROMO · ¿Qué esperamos en 2027? (franja bajo el menú; para retirarla, quitar este bloque y la sección .promo27) */
+  .promo27 { margin-top: 64px; background: #002855; font-family: 'Krub', Arial, sans-serif; }
+  .promo27 + .hero { margin-top: 0; }
+  .promo27-link { display: grid; grid-template-columns: minmax(0, 1fr) 42%; min-height: 290px; color: #fff; text-decoration: none; }
+  .promo27-txt { padding: 2rem 2rem 2rem max(2rem, calc((100vw - 1100px) / 2)); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  .promo27-eyebrow { font-size: 0.95rem; font-weight: 600; color: #ff977e; }
+  .promo27-h { font-size: clamp(2.2rem, 4.3vw, 3.6rem); line-height: 1.02; font-weight: 700; letter-spacing: -0.02em; margin: 0.4rem 0 0.7rem; }
+  .promo27-sub { font-size: 1.15rem; line-height: 1.4; font-weight: 500; }
+  .promo27-btn { margin-top: 1.25rem; background: #fff; color: #002855; font-weight: 700; font-size: 1rem; line-height: 1.2; padding: 0.85rem 1.5rem; border-radius: 4px; transition: background 0.2s; }
+  .promo27-link:hover .promo27-btn { background: #ff977e; }
+  .promo27-link:focus-visible { outline: 3px solid #ff977e; outline-offset: -3px; }
+  .promo27-img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block; min-height: 0; }
+  .promo27-cinta { height: 6px; background: linear-gradient(90deg, #e5352a 0 34%, #ff977e 34% 67%, #167f9c 67% 100%); }
+  @media (max-width: 760px) {
+    .promo27-link { grid-template-columns: 1fr; min-height: 0; }
+    .promo27-txt { padding: 1.6rem 1.25rem 1.5rem; }
+    .promo27-img { height: 190px; object-position: 60% 15%; }
+  }
 
   /* PILLARS */
   .pillars { padding: 0; max-width: 100%; margin: 0; display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; }
@@ -204,6 +223,19 @@
   </div>
 </header>
 
+<section class="promo27" aria-label="Artículo destacado">
+  <a class="promo27-link" href="/articulos/balance-2026-tendencias-seguro-2027.html">
+    <div class="promo27-txt">
+      <div class="promo27-eyebrow">Nuevo artículo de Carlos Biurrun</div>
+      <div class="promo27-h">¿Qué esperamos en&nbsp;2027?</div>
+      <div class="promo27-sub">7 tendencias que marcarán el seguro</div>
+      <span class="promo27-btn">Lee el artículo completo</span>
+    </div>
+    <img class="promo27-img" src="/img/promo/que-esperamos-en-2027.jpg" width="1100" height="643" alt="Carlos Biurrun, de perfil, leyendo con la mano en la barbilla">
+  </a>
+  <div class="promo27-cinta"></div>
+</section>
+
 <section class="hero">
   <div class="hero-bg"></div>
   <div class="hero-overlay"></div>
@@ -235,7 +267,7 @@
       </a>
     </div>
     <div class="hero-stats">
-      <div class="stat"><div class="stat-num" id="ii-total">64</div><div class="stat-label">Artículos publicados</div></div>
+      <div class="stat"><div class="stat-num" id="ii-total">65</div><div class="stat-label">Artículos publicados</div></div>
       <div class="stat"><div class="stat-num" id="ii-areas">10</div><div class="stat-label">Áreas temáticas</div></div>
       <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Años de expertise</div></div>
     </div>
@@ -408,7 +440,7 @@
     <div class="biblioteca-header">
       <div>
         <div class="section-label">Biblioteca de análisis</div>
-        <h2>Todos los artículos <span class="biblioteca-count">— 64 publicaciones</span></h2>
+        <h2>Todos los artículos <span class="biblioteca-count">— 65 publicaciones</span></h2>
       </div>
     </div>
 
@@ -590,8 +622,15 @@
 
     <!-- CORREDORES Y DISTRIBUCIÓN -->
     <div class="cat-section" data-cat="corredores">
-      <div class="cat-title">Corredores y Distribución <span class="cat-count-badge">19</span></div>
+      <div class="cat-title">Corredores y Distribución <span class="cat-count-badge">20</span></div>
       <div class="articulos-grid">
+        <a href="/articulos/balance-2026-tendencias-seguro-2027.html" class="articulo-card">
+          <span class="card-nuevo">Nuevo</span>
+          <span class="card-tag">Opinión · Distribución · Tendencias 2027</span>
+          <div class="card-titulo">2026 nos dio crecimiento; 2027 podría pedirnos resultados: 7 tendencias para hacerlo posible</div>
+          <div class="card-frase">Carlos Biurrun, Community of Insurance</div>
+          <div class="card-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 8 min</div>
+        </a>
         <a href="/articulos/crisis-corredurias-seguros-evolucionar-o-perder-relevancia.html" class="articulo-card">
           <span class="card-nuevo">Nuevo</span>
           <span class="card-tag">Conferencia · Corredores · APECOSE 2026</span>
@@ -854,8 +893,15 @@
 
     <!-- MERCADOS E INFORMES -->
     <div class="cat-section" data-cat="mercados">
-      <div class="cat-title">Mercados, Regulación e Informes <span class="cat-count-badge">7</span></div>
+      <div class="cat-title">Mercados, Regulación e Informes <span class="cat-count-badge">8</span></div>
       <div class="articulos-grid">
+        <a href="/articulos/balance-2026-tendencias-seguro-2027.html" class="articulo-card">
+          <span class="card-nuevo">Nuevo</span>
+          <span class="card-tag">Opinión · Mercados · Tendencias 2027</span>
+          <div class="card-titulo">2026 nos dio crecimiento; 2027 podría pedirnos resultados: 7 tendencias para hacerlo posible</div>
+          <div class="card-frase">Carlos Biurrun, Community of Insurance</div>
+          <div class="card-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 8 min</div>
+        </a>
         <a href="/articulos/2026-12-21_calderon-aviva-vital-digicare-seguro-vida-que-se-vive.html" class="articulo-card">
           <span class="card-nuevo">Nuevo</span>
           <span class="card-tag">Líderes en acción · Seguro de vida · Salud digital</span>

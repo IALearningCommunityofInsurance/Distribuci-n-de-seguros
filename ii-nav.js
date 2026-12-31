@@ -38,6 +38,8 @@
   /* Orden de los bloques en el panel (índices de AREAS) */
   var ORDEN = [8, 2, 0, 1, 3, 4, 5, 6, 7];
   var ARTICULOS = [
+    /* Opinión · Carlos Biurrun: balance 2026 y tendencias 2027 */
+    { f: 'balance-2026-tendencias-seguro-2027.html', t: '2026 nos dio crecimiento; 2027 podría pedirnos resultados: 7 tendencias para hacerlo posible', c: [5, 2], m: 8, n: 1 },
     /* Líderes en acción · IA: Maximiliano Herren */
     { f: '2026-12-27_herren-profesiones-expuestas-reemplazo-ia.html', t: 'Situación de las profesiones más expuestas al reemplazo por IA', c: [0, 6], m: 7, n: 1 },
     /* Conferencia APECOSE 2026 · Carlos Biurrun */
