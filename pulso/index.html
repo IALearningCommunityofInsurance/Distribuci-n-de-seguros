@@ -20,9 +20,18 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
-<link href="https://fonts.googleapis.com/css2?family=Krub:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="krub-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/medicion.js"></script>
 <style>
+@font-face{font-family:Krub;font-weight:400;font-display:swap;src:url(krub-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Krub;font-weight:600;font-display:swap;src:url(krub-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Krub;font-weight:700;font-display:swap;src:url(krub-latin-700-normal.woff2) format("woff2")}
+/* Aviso de cookies compacto dentro de la app: no tapa el contenido */
+#ii-cookies{left:10px!important;right:10px!important;bottom:calc(68px + env(safe-area-inset-bottom))!important;padding:10px 12px!important;font-size:12.5px!important;line-height:1.35!important;border-top-width:3px!important}
+#ii-cookies p{margin:0 0 8px!important}#ii-cookies .ii-b{flex-wrap:nowrap!important;gap:8px!important}
+#ii-cookies button{flex:1 1 0!important;min-height:0!important;padding:7px 10px!important;font-size:13px!important}
+.nuevo{margin:0 0 14px;padding:10px 14px;border-left:4px solid var(--red);background:var(--card);border-radius:0 6px 6px 0;font-weight:600;font-size:15px}
+.pista{margin:0 0 14px;color:var(--soft);font-size:14px}
 :root{color-scheme:light dark;--navy:#002855;--red:#e5352a;--coral:#ff977e;--teal:#167f9c;--bg:light-dark(#f3f5f7,#001a38);--card:light-dark(#fff,#0b2f5a);--ink:light-dark(#14263b,#f1f5f9);--soft:light-dark(#526173,#b3c3d4);--line:light-dark(#d5dce3,#285079);--link:light-dark(#00618a,#8fd6cb);--act:light-dark(#002855,#ff977e);--on:light-dark(#fff,#002855)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -61,7 +70,7 @@ section{padding-top:24px}#v-hoy h1,.w>h1{font-size:clamp(25px,6.4vw,36px);margin
 .end{background:var(--navy);color:#fff;border-color:var(--navy)}.end h2{color:var(--coral);font-size:20px}.end p{font-size:20px;line-height:1.4}.end button,.end .b{border-color:var(--coral);background:var(--coral);color:var(--navy)}.end .b2{background:transparent;color:#fff;border-color:#fff}
 .nav{display:flex;justify-content:center;gap:12px;padding-bottom:20px}
 </style>
-<section id="v-hoy"><div class="w"><h1 id="ti"></h1><p class="lead" id="le"></p></div><div id="deck" tabindex="0" aria-label="Las seis noticias"></div><div class="nav"><button class="b2" id="prev">Anterior</button><button id="next">Siguiente</button></div></section>
+<section id="v-hoy"><div class="w"><div id="aviso"></div><h1 id="ti"></h1><p class="lead" id="le"></p></div><div id="deck" tabindex="0" aria-label="Las seis noticias"></div><div class="nav"><button class="b2" id="prev">Anterior</button><button id="next">Siguiente</button></div></section>
 <style>
 #q{width:100%;font:16px Krub,Arial;padding:12px 14px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);margin:12px 0 4px}
 .e{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.e small{color:var(--soft);font-size:14px}.e h2{font-size:20px;margin:2px 0}.e p{font-size:15px;color:var(--link)}
@@ -75,7 +84,7 @@ section{padding-top:24px}#v-hoy h1,.w>h1{font-size:clamp(25px,6.4vw,36px);margin
 <section id="v-invitar" hidden><div class="w"><h1>¿A quién le vendría bien?</h1><p class="lead">Piensa en un colega que no tiene tiempo de leerlo todo. Seis noticias, con su fuente, en un par de minutos.</p><div class="inv"><img src="qr.svg" alt="Código QR para abrir El pulso del seguro"><div><h2>Que apunte aquí con su cámara</h2><p>O envíale el enlace. No tiene que registrarse para leer.</p><button id="invita">Enviar invitación</button></div></div></div></section>
 <section id="v-avisos" hidden><div class="w"><h1>Que no se te pase ninguna entrega</h1>
 <div class="bl" id="inst"><h2>Ponla en tu pantalla de inicio</h2><div id="ayuda"></div><button id="instala" hidden>Instalar la app</button></div>
-<div class="bl"><h2>Un recordatorio cada lunes</h2><p>Lunes a las 9:15, hora de Madrid. Tu calendario te avisa; no nos das ningún dato.</p><div class="row"><a class="b" id="ics" href="pulso.ics">Apple u Outlook</a><a class="b b2" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Leer%20El%20pulso%20del%20seguro&amp;dates=20270111T091500/20270111T092000&amp;ctz=Europe/Madrid&amp;recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DMO&amp;details=https%3A%2F%2Fhub.communityofinsurance.com%2Fpulso%2F">Google Calendar</a></div></div>
+<div class="bl"><h2>Un recordatorio cada lunes</h2><p>Lunes a las 9:15, hora de Madrid, justo cuando sale la entrega nueva. Tu calendario te avisa; no nos das ningún dato. Al abrir la app, te decimos si hay entregas nuevas desde tu última visita.</p><div class="row"><a class="b" id="ics" href="pulso.ics">Apple u Outlook</a><a class="b b2" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Leer%20El%20pulso%20del%20seguro&amp;dates=20270111T091500/20270111T092000&amp;ctz=Europe/Madrid&amp;recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DMO&amp;details=https%3A%2F%2Fhub.communityofinsurance.com%2Fpulso%2F">Google Calendar</a></div></div>
 <div class="bl"><h2>La newsletter de Insur·Insights</h2><p>Los artículos y análisis de la comunidad, en LinkedIn.</p><a class="b b2" target="_blank" rel="noopener" href="https://www.linkedin.com/newsletters/insur-insights-6904496542087274496">Suscribirme en LinkedIn</a></div>
 <div class="bl"><h2>Insur·Insights, El seguro que viene</h2><p>Informes, opinión y Líderes en acción.</p><a class="b b2" href="https://hub.communityofinsurance.com/">Ir al hub</a></div></div></section>
 </main>
@@ -113,10 +122,11 @@ $('invita').onclick=()=>comparte('Sigo El pulso del seguro: seis noticias del se
 
 /* ---- Entrega ---- */
 const Y=[30,20,36,16,28,22];
+function racha(){let k=0;for(const e of E){if((leidas[e.n]||[]).length>=6)k++;else break}return k>1?` Llevas ${k} entregas seguidas leídas.`:''}
 function latidos(){
   const L=leidas[act.n]||[];
   $('ecg').innerHTML=Y.map((y,i)=>{const x=i*60;return `<g data-i="${i}" role="button" tabindex="0" class="${L.includes(i)?'r ':''}${i===pos?'on':''}" aria-label="Noticia ${i+1}: ${esc(act.noticias[i].t)}"><rect x="${x}" width="60" height="92" fill="transparent"/><path d="M${x},68h12l5,-4l4,4l4,6L${x+31},${y}L${x+37},86L${x+43},68l6,-5l5,5H${x+60}"/><circle cx="${x+31}" cy="${y}" r="11.5"/><text x="${x+31}" y="${y+4.6}">${i+1}</text></g>`}).join('');
-  $('cnt').textContent=L.length>=6?'Las seis leídas. ¿A quién se lo enviarías?':`${L.length} de 6 leídas`;
+  $('cnt').textContent=L.length>=6?'Las seis leídas. ¿A quién se lo enviarías?'+racha():`${L.length} de 6 leídas`;
 }
 function lee(i){pos=i;if(i<6){const L=leidas[act.n]=leidas[act.n]||[];if(!L.includes(i)){L.push(i);if(L.length===6)mide('pulso_completa',{entrega:act.n});try{localStorage.setItem('pulso-leidas',JSON.stringify(leidas))}catch(e){}}}
   latidos();$('prev').disabled=i===0;$('next').disabled=i===6;$('prev').style.opacity=i===0?.4:1;$('next').style.opacity=i===6?.4:1}
@@ -145,6 +155,14 @@ function lista(){
 }
 $('q').addEventListener('input',lista);
 
+
+/* ---- Entrega nueva desde la última visita / pista de uso ---- */
+function avisoEntrega(){
+  const a=$('aviso');let ult=0;try{ult=+localStorage.getItem('pulso-ultima')||0}catch(e){}
+  const n=E[0].n;
+  a.innerHTML=!ult?'<p class="pista">Desliza las tarjetas hacia la izquierda: seis noticias, cada una con su fuente.</p>':n>ult?`<p class="nuevo">Hay ${n-ult>1?(n-ult)+' entregas nuevas':'una entrega nueva'} desde tu última visita. Esta es la nº ${n}.</p>`:'';
+  try{localStorage.setItem('pulso-ultima',String(n))}catch(e){}
+}
 /* ---- Navegación ---- */
 function ruta(){
   if(!E.length)return;
@@ -181,7 +199,7 @@ async function nuevas(){
   const X=(await Promise.all(R.map(async u=>{try{const r=await fetch(u);return r.ok?interpreta(await r.text(),u):null}catch(e){return null}}))).filter(Boolean);
   if(X.length){E=[...X,...E].sort((a,b)=>b.n-a.n);lista();if(!location.hash||location.hash==='#hoy')ruta()}
 }
-fetch('entregas.json').then(r=>r.json()).then(d=>{E=d;lista();ruta();if(/^https?:$/.test(location.protocol)&&(enHub||/^(localhost|127\.)/.test(location.hostname)))nuevas().catch(()=>{})})
+fetch('entregas.json').then(r=>r.json()).then(d=>{E=d;avisoEntrega();lista();ruta();if(/^https?:$/.test(location.protocol)&&(enHub||/^(localhost|127\.)/.test(location.hostname)))nuevas().catch(()=>{})})
  .catch(()=>{$('wk').textContent='No se han podido cargar las noticias. Comprueba la conexión y vuelve a abrir la app.'});
 if(enHub&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
 }

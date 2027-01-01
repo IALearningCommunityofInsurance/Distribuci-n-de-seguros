@@ -1,0 +1,24 @@
+name: App El pulso, datos de las entregas
+on:
+  push:
+    branches: [main]
+    paths: ['articulos/*_actualidad-*.html', '.github/scripts/generar_entregas.py']
+permissions:
+  contents: write
+jobs:
+  entregas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerar pulso/entregas.json
+        run: python3 .github/scripts/generar_entregas.py
+      - name: Guardar cambios si los hay
+        run: |
+          if [ -n "$(git status --porcelain pulso/entregas.json)" ]; then
+            git config user.name "Insur·Insights bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add pulso/entregas.json
+            git commit -m "App El pulso: actualiza entregas.json con las entregas publicadas"
+            git pull --rebase origin main
+            git push
+          fi

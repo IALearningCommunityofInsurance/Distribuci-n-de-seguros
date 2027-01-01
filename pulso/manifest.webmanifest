@@ -1,1 +1,95 @@
-{"id":"/pulso/","name":"El pulso del seguro","short_name":"El pulso","description":"Seis noticias del seguro cada semana, con su fuente y una pregunta abierta.","lang":"es","start_url":"/pulso/?utm_source=app_pulso&utm_medium=icono","scope":"/","display":"standalone","background_color":"#002855","theme_color":"#002855","icons":[{"src":"icono-192.png","sizes":"192x192","type":"image/png"},{"src":"icono-512.png","sizes":"512x512","type":"image/png"},{"src":"icono-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+ "id": "/pulso/",
+ "name": "El pulso del seguro",
+ "short_name": "El pulso",
+ "description": "Seis noticias del seguro en el mundo, con su fuente y una pregunta abierta. Una entrega nueva cada lunes.",
+ "lang": "es",
+ "start_url": "/pulso/?utm_source=app_pulso&utm_medium=icono",
+ "scope": "/pulso/",
+ "display": "standalone",
+ "background_color": "#002855",
+ "theme_color": "#002855",
+ "icons": [
+  {
+   "src": "icono-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icono-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "categories": [
+  "news",
+  "business",
+  "finance"
+ ],
+ "shortcuts": [
+  {
+   "name": "Esta semana",
+   "short_name": "Hoy",
+   "url": "/pulso/?utm_source=app_pulso&utm_medium=atajo#hoy",
+   "icons": [
+    {
+     "src": "icono-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Todas las entregas",
+   "short_name": "Entregas",
+   "url": "/pulso/?utm_source=app_pulso&utm_medium=atajo#entregas",
+   "icons": [
+    {
+     "src": "icono-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Invitar a un colega",
+   "short_name": "Invitar",
+   "url": "/pulso/?utm_source=app_pulso&utm_medium=atajo#invitar",
+   "icons": [
+    {
+     "src": "icono-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "captura-hoy.png",
+   "sizes": "780x1560",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Las seis noticias de la semana"
+  },
+  {
+   "src": "captura-entregas.png",
+   "sizes": "780x1560",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Buscador de todas las entregas"
+  },
+  {
+   "src": "captura-invitar.png",
+   "sizes": "780x1560",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Invitar a un colega con un QR"
+  }
+ ]
+}
