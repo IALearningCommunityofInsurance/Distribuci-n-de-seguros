@@ -16,3 +16,7 @@ for f in sorted(glob.glob('articulos/*.html')):
     if s != o:
         open(f, 'w', encoding='utf8').write(s)
         print('actualizado', f)
+
+# Enlaces HTML a otros artículos en cada página (véase enlaces_relacionados.py)
+import runpy, os
+runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'enlaces_relacionados.py'))

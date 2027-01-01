@@ -466,6 +466,8 @@
             '<a class="iinav-cta ' + (VOLVER ? 'sec' : 'pri') + '" href="' + INDEX + '">' + IC.back + 'Volver a la biblioteca</a>' +
             '<button type="button" class="iinav-cta sec" id="iinav-open2">' + IC.list + 'Ver los ' + ARTICULOS.length + ' artículos</button>' +
           '</div></div>';
+        var fijo = document.getElementById('iinav-more');              /* enlaces HTML para buscadores: los sustituye este bloque */
+        if (fijo) fijo.parentNode.removeChild(fijo);
         var footers = document.querySelectorAll('footer');
         var anchor = footers.length ? footers[footers.length - 1] : null;
         if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(more, anchor);
